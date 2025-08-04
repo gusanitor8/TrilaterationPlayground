@@ -1,0 +1,6 @@
+## Python pycache files
+*.py[cod]
+__pycache__/
+
+# macOS specific files
+.DS_Store

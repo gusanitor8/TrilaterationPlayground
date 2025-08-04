@@ -1,0 +1,2337 @@
+Position: Coordinate(x: 3.6747973, y: 1.1565124, z: 0.0)
+Timestamp: 1749681959.5002332
+Position: Coordinate(x: 3.6747973, y: 1.1565126, z: 0.0)
+Timestamp: 1749681959.500393
+Position: Coordinate(x: 3.6747968, y: 1.1565126, z: 0.0)
+Timestamp: 1749681959.500493
+Position: Coordinate(x: 3.6747975, y: 1.159872, z: 0.0)
+Timestamp: 1749681959.620473
+Position: Coordinate(x: 3.6747975, y: 1.159872, z: 0.0)
+Timestamp: 1749681959.620692
+Position: Coordinate(x: 3.6747973, y: 1.1598719, z: 0.0)
+Timestamp: 1749681959.79573
+Position: Coordinate(x: 3.674797, y: 1.1618714, z: 0.0)
+Timestamp: 1749681959.9266171
+Position: Coordinate(x: 3.674797, y: 1.1618714, z: 0.0)
+Timestamp: 1749681959.926906
+Position: Coordinate(x: 1.012758, y: 1.1618719, z: 0.0)
+Timestamp: 1749681960.1035109
+Position: Coordinate(x: 1.0127585, y: 1.160943, z: 0.0)
+Timestamp: 1749681960.237788
+Position: Coordinate(x: 1.0127585, y: 1.160943, z: 0.0)
+Timestamp: 1749681960.2380152
+Position: Coordinate(x: 0.8267203, y: 1.1609434, z: 0.0)
+Timestamp: 1749681960.403965
+Position: Coordinate(x: 0.8267205, y: 1.1615268, z: 0.0)
+Timestamp: 1749681960.543885
+Position: Coordinate(x: 0.8267205, y: 1.1615268, z: 0.0)
+Timestamp: 1749681960.544179
+Position: Coordinate(x: 0.73988545, y: 1.1615269, z: 0.0)
+Timestamp: 1749681960.71516
+Position: Coordinate(x: 0.73988533, y: 1.1615268, z: 0.0)
+Timestamp: 1749681960.798891
+Position: Coordinate(x: 0.7495375, y: 1.1505607, z: 0.0)
+Timestamp: 1749681960.799145
+Position: Coordinate(x: 0.7495375, y: 1.1505607, z: 0.0)
+Timestamp: 1749681960.799341
+Position: Coordinate(x: 0.7495376, y: 1.1562018, z: 0.0)
+Timestamp: 1749681960.996458
+Position: Coordinate(x: 0.7495376, y: 1.1562018, z: 0.0)
+Timestamp: 1749681960.9965792
+Position: Coordinate(x: 0.71522975, y: 1.1562017, z: 0.0)
+Timestamp: 1749681961.020118
+Position: Coordinate(x: 0.71522987, y: 1.1546279, z: 0.0)
+Timestamp: 1749681961.303498
+Position: Coordinate(x: 0.71522987, y: 1.1546279, z: 0.0)
+Timestamp: 1749681961.303712
+Position: Coordinate(x: 0.7718009, y: 1.154628, z: 0.0)
+Timestamp: 1749681961.3272629
+Position: Coordinate(x: 0.7718006, y: 1.1543025, z: 0.0)
+Timestamp: 1749681961.6113749
+Position: Coordinate(x: 0.7718006, y: 1.1543025, z: 0.0)
+Timestamp: 1749681961.6116
+Position: Coordinate(x: 0.7845559, y: 1.1543021, z: 0.0)
+Timestamp: 1749681961.638712
+Position: Coordinate(x: 0.78455585, y: 1.1498947, z: 0.0)
+Timestamp: 1749681961.919493
+Position: Coordinate(x: 0.78455585, y: 1.1498947, z: 0.0)
+Timestamp: 1749681961.919701
+Position: Coordinate(x: 0.7338987, y: 1.1498947, z: 0.0)
+Timestamp: 1749681961.944458
+Position: Coordinate(x: 0.73389864, y: 1.1498947, z: 0.0)
+Timestamp: 1749681962.058486
+Position: Coordinate(x: 0.7157034, y: 1.1705666, z: 0.0)
+Timestamp: 1749681962.058694
+Position: Coordinate(x: 0.7157034, y: 1.1705666, z: 0.0)
+Timestamp: 1749681962.058936
+Position: Coordinate(x: 0.71570325, y: 1.1715426, z: 0.0)
+Timestamp: 1749681962.227895
+Position: Coordinate(x: 0.71570325, y: 1.1715426, z: 0.0)
+Timestamp: 1749681962.2281141
+Position: Coordinate(x: 0.6957816, y: 1.1715422, z: 0.0)
+Timestamp: 1749681962.250763
+Position: Coordinate(x: 0.6957813, y: 1.1715426, z: 0.0)
+Timestamp: 1749681962.535585
+Position: Coordinate(x: 0.69578165, y: 1.1735834, z: 0.0)
+Timestamp: 1749681962.535873
+Position: Coordinate(x: 0.69867045, y: 1.1735833, z: 0.0)
+Timestamp: 1749681962.5656672
+Position: Coordinate(x: 0.7300419, y: 1.1735833, z: 0.0)
+Timestamp: 1749681962.872688
+Position: Coordinate(x: 0.73004186, y: 1.17211, z: 0.0)
+Timestamp: 1749681962.977943
+Position: Coordinate(x: 0.73004186, y: 1.17211, z: 0.0)
+Timestamp: 1749681962.978219
+Position: Coordinate(x: 0.7416316, y: 1.1589426, z: 0.0)
+Timestamp: 1749681963.1384811
+Position: Coordinate(x: 0.7416316, y: 1.1589426, z: 0.0)
+Timestamp: 1749681963.1386828
+Position: Coordinate(x: 0.7416316, y: 1.1589426, z: 0.0)
+Timestamp: 1749681963.138929
+Position: Coordinate(x: 0.7365337, y: 1.1589425, z: 0.0)
+Timestamp: 1749681963.174621
+Position: Coordinate(x: 0.7365339, y: 1.1585038, z: 0.0)
+Timestamp: 1749681963.283699
+Position: Coordinate(x: 0.7365339, y: 1.1585038, z: 0.0)
+Timestamp: 1749681963.2839742
+Position: Coordinate(x: 0.7421304, y: 1.1585039, z: 0.0)
+Timestamp: 1749681963.4916701
+Position: Coordinate(x: 0.7722392, y: 1.1242967, z: 0.0)
+Timestamp: 1749681963.496992
+Position: Coordinate(x: 0.7722392, y: 1.1242967, z: 0.0)
+Timestamp: 1749681963.497189
+Position: Coordinate(x: 0.7722392, y: 1.1242967, z: 0.0)
+Timestamp: 1749681963.4973788
+Position: Coordinate(x: 0.77223927, y: 1.1285073, z: 0.0)
+Timestamp: 1749681963.595264
+Position: Coordinate(x: 0.77223927, y: 1.1285073, z: 0.0)
+Timestamp: 1749681963.5954819
+Position: Coordinate(x: 0.8224522, y: 1.1285077, z: 0.0)
+Timestamp: 1749681963.806514
+Position: Coordinate(x: 0.8224524, y: 1.1299413, z: 0.0)
+Timestamp: 1749681963.903544
+Position: Coordinate(x: 0.8224524, y: 1.1299413, z: 0.0)
+Timestamp: 1749681963.903656
+Position: Coordinate(x: 0.187263, y: 1.1299411, z: 0.0)
+Timestamp: 1749681964.112544
+Position: Coordinate(x: 0.18726294, y: 1.1294136, z: 0.0)
+Timestamp: 1749681964.212683
+Position: Coordinate(x: 0.18726294, y: 1.1294136, z: 0.0)
+Timestamp: 1749681964.2129521
+Position: Coordinate(x: 0.28880274, y: 1.1294135, z: 0.0)
+Timestamp: 1749681964.4254332
+Position: Coordinate(x: 0.28880224, y: 1.1271557, z: 0.0)
+Timestamp: 1749681964.513484
+Position: Coordinate(x: 0.28880224, y: 1.1271557, z: 0.0)
+Timestamp: 1749681964.5137038
+Position: Coordinate(x: 0.28880262, y: 1.1143261, z: 0.0)
+Timestamp: 1749681964.8167372
+Position: Coordinate(x: 0.28880262, y: 1.1143261, z: 0.0)
+Timestamp: 1749681964.816945
+Position: Coordinate(x: 0.36265397, y: 1.1143265, z: 0.0)
+Timestamp: 1749681964.995525
+Position: Coordinate(x: 0.36265445, y: 1.1020172, z: 0.0)
+Timestamp: 1749681965.123517
+Position: Coordinate(x: 0.36265445, y: 1.1020172, z: 0.0)
+Timestamp: 1749681965.12363
+Position: Coordinate(x: 0.36265415, y: 1.0960461, z: 0.0)
+Timestamp: 1749681965.4406261
+Position: Coordinate(x: 0.36265415, y: 1.0960461, z: 0.0)
+Timestamp: 1749681965.440861
+Position: Coordinate(x: 0.36265415, y: 1.0972017, z: 0.0)
+Timestamp: 1749681965.75299
+Position: Coordinate(x: 0.36265415, y: 1.0972017, z: 0.0)
+Timestamp: 1749681965.753209
+Position: Coordinate(x: 0.3626542, y: 1.0994258, z: 0.0)
+Timestamp: 1749681966.057436
+Position: Coordinate(x: 0.3626542, y: 1.0994258, z: 0.0)
+Timestamp: 1749681966.057662
+Position: Coordinate(x: 0.3626542, y: 1.0922865, z: 0.0)
+Timestamp: 1749681966.363895
+Position: Coordinate(x: 0.3626542, y: 1.0922865, z: 0.0)
+Timestamp: 1749681966.364112
+Connected to: <EstimoteUWB.PeripheralAdapter: 0x126294e00>
+Position: Coordinate(x: 0.36265394, y: 1.0873933, z: 0.0)
+Timestamp: 1749681966.740397
+Position: Coordinate(x: 0.36265394, y: 1.0873933, z: 0.0)
+Timestamp: 1749681966.740762
+Position: Coordinate(x: 0.36265433, y: 1.0819993, z: 0.0)
+Timestamp: 1749681967.135618
+Position: Coordinate(x: 0.36265433, y: 1.0819993, z: 0.0)
+Timestamp: 1749681967.13584
+"session invoked for FFED15E2-EBE6-8D18-51EE-E5B3A212784D"
+Position: Coordinate(x: 0.36265388, y: 1.0811083, z: 0.0)
+Timestamp: 1749681967.441308
+Position: Coordinate(x: 0.36265388, y: 1.0811083, z: 0.0)
+Timestamp: 1749681967.441461
+Position: Coordinate(x: 0.36265403, y: 1.0806168, z: 0.0)
+Timestamp: 1749681967.755851
+Position: Coordinate(x: 0.36265403, y: 1.0806168, z: 0.0)
+Timestamp: 1749681967.7560802
+Position: Coordinate(x: 0.36265403, y: 1.0806168, z: 0.0)
+Timestamp: 1749681969.70996
+Position: Coordinate(x: 0.36265427, y: 1.2592077, z: 2.5532737)
+Timestamp: 1749681969.710324
+Position: Coordinate(x: 1.342432, y: 1.259208, z: 0.0)
+Timestamp: 1749681969.855444
+Position: Coordinate(x: 1.3424324, y: 1.3751639, z: 2.4332232)
+Timestamp: 1749681970.013884
+Position: Coordinate(x: 1.3424324, y: 1.3751639, z: 2.4332232)
+Timestamp: 1749681970.013998
+Position: Coordinate(x: 1.342432, y: 1.3751644, z: 2.4332223)
+Timestamp: 1749681970.038319
+Position: Coordinate(x: 1.342432, y: 1.3751639, z: 2.4332242)
+Timestamp: 1749681970.038385
+Position: Coordinate(x: 1.3424324, y: 1.3751639, z: 2.4332232)
+Timestamp: 1749681970.038444
+Position: Coordinate(x: 3.8118608, y: 1.3751631, z: 0.0)
+Timestamp: 1749681970.038619
+Position: Coordinate(x: 3.8118608, y: -0.95924425, z: 0.0)
+Timestamp: 1749681970.1778731
+Position: Coordinate(x: 3.8118608, y: -0.95924425, z: 0.0)
+Timestamp: 1749681970.178081
+Position: Coordinate(x: 4.2510347, y: -0.8757895, z: 0.0)
+Timestamp: 1749681970.3152552
+Position: Coordinate(x: 4.2510347, y: -0.8757895, z: 0.0)
+Timestamp: 1749681970.315538
+Position: Coordinate(x: 4.2510347, y: -0.8757895, z: 0.0)
+Timestamp: 1749681970.315736
+Position: Coordinate(x: 3.3924565, y: 0.09965753, z: 2.780521)
+Timestamp: 1749681970.3434448
+Position: Coordinate(x: 3.3924565, y: 0.4390257, z: 2.7110538)
+Timestamp: 1749681970.502012
+Position: Coordinate(x: 3.3924565, y: 0.4390257, z: 2.7110538)
+Timestamp: 1749681970.502225
+Position: Coordinate(x: 3.2024963, y: 0.6548432, z: 3.060276)
+Timestamp: 1749681970.655527
+Position: Coordinate(x: 3.2024963, y: 0.8857614, z: 2.9472504)
+Timestamp: 1749681970.810408
+Position: Coordinate(x: 3.2024963, y: 0.8857614, z: 2.9472504)
+Timestamp: 1749681970.810679
+Position: Coordinate(x: 3.0048223, y: 0.8481976, z: 0.0)
+Timestamp: 1749681970.8798451
+Position: Coordinate(x: 3.0048223, y: 0.8481976, z: 0.0)
+Timestamp: 1749681970.880063
+Position: Coordinate(x: 3.0048223, y: 0.8481976, z: 0.0)
+Timestamp: 1749681970.8802118
+Position: Coordinate(x: 3.0048223, y: 0.8481976, z: 0.0)
+Timestamp: 1749681970.880348
+Position: Coordinate(x: 3.0048223, y: 0.68324274, z: 0.0)
+Timestamp: 1749681970.9663491
+Position: Coordinate(x: 3.1902792, y: 0.9291864, z: 0.0)
+Timestamp: 1749681971.118799
+Position: Coordinate(x: 3.1902792, y: 0.9291864, z: 0.0)
+Timestamp: 1749681971.119008
+Position: Coordinate(x: 3.3810441, y: 0.9654369, z: 2.8600225)
+Timestamp: 1749681971.1829681
+Position: Coordinate(x: 3.3810441, y: 0.9654369, z: 2.8600225)
+Timestamp: 1749681971.183251
+Position: Coordinate(x: 3.3810441, y: 0.9654369, z: 2.8600225)
+Timestamp: 1749681971.1834512
+Position: Coordinate(x: 3.3810441, y: 0.9654369, z: 2.8600225)
+Timestamp: 1749681971.183642
+Position: Coordinate(x: 3.381044, y: 0.90874803, z: 2.5745316)
+Timestamp: 1749681971.270653
+Position: Coordinate(x: 3.5510612, y: 1.1342161, z: 3.166861)
+Timestamp: 1749681971.433241
+Position: Coordinate(x: 3.5510612, y: 1.1342161, z: 3.166861)
+Timestamp: 1749681971.433454
+Position: Coordinate(x: 3.551061, y: 0.99607944, z: 2.5529523)
+Timestamp: 1749681971.583785
+Position: Coordinate(x: 3.5510612, y: 0.9960795, z: 2.5529537)
+Timestamp: 1749681971.597097
+Position: Coordinate(x: 3.6189258, y: 1.0089759, z: 2.8736582)
+Timestamp: 1749681971.597378
+Position: Coordinate(x: 3.6189258, y: 1.0089759, z: 2.8736582)
+Timestamp: 1749681971.597575
+Position: Coordinate(x: 3.6189258, y: 1.0089759, z: 2.8736582)
+Timestamp: 1749681971.5977669
+Position: Coordinate(x: 3.7671113, y: 1.205492, z: 3.293001)
+Timestamp: 1749681971.75035
+Position: Coordinate(x: 3.7671113, y: 1.205492, z: 3.293001)
+Timestamp: 1749681971.75056
+Position: Coordinate(x: 3.7671113, y: 0.90944123, z: 0.0)
+Timestamp: 1749681971.896302
+Position: Coordinate(x: 3.8070574, y: 0.96241504, z: 1.72651)
+Timestamp: 1749681972.0665169
+Position: Coordinate(x: 3.8070574, y: 0.96241504, z: 1.72651)
+Timestamp: 1749681972.066807
+Position: Coordinate(x: 3.807057, y: 0.7076154, z: 0.0)
+Timestamp: 1749681972.20557
+Position: Coordinate(x: 3.98211, y: 0.93976146, z: 0.0)
+Timestamp: 1749681972.377691
+Position: Coordinate(x: 3.98211, y: 0.93976146, z: 0.0)
+Timestamp: 1749681972.3779678
+Position: Coordinate(x: 3.9821095, y: 0.74476564, z: 0.0)
+Timestamp: 1749681972.511137
+Position: Coordinate(x: 4.13225, y: 0.9438734, z: 0.0)
+Timestamp: 1749681972.677875
+Position: Coordinate(x: 4.13225, y: 0.9438734, z: 0.0)
+Timestamp: 1749681972.678149
+Position: Coordinate(x: 4.13225, y: 0.71214867, z: 0.0)
+Timestamp: 1749681972.827969
+Position: Coordinate(x: 4.1935463, y: 0.79343635, z: 0.0)
+Timestamp: 1749681972.981055
+Position: Coordinate(x: 4.1935463, y: 0.79343635, z: 0.0)
+Timestamp: 1749681972.981269
+Position: Coordinate(x: 4.1935463, y: 0.1174341, z: 0.0)
+Timestamp: 1749681974.360606
+Position: Coordinate(x: 6.538891, y: 0.56311274, z: 3.889781)
+Timestamp: 1749681974.46177
+Position: Coordinate(x: 6.538891, y: 0.56311274, z: 3.889781)
+Timestamp: 1749681974.4620109
+Position: Coordinate(x: 6.538891, y: 0.56311274, z: 3.889781)
+Timestamp: 1749681974.462213
+Position: Coordinate(x: 6.5388913, y: 3.2277026, z: 0.0)
+Timestamp: 1749681974.658307
+Position: Coordinate(x: 6.538891, y: -2.083357, z: 2.8538084)
+Timestamp: 1749681974.6585732
+Position: Coordinate(x: 6.538891, y: -2.083357, z: 2.8538084)
+Timestamp: 1749681974.658773
+Position: Coordinate(x: 6.538891, y: -2.083357, z: 2.8538084)
+Timestamp: 1749681974.658963
+Position: Coordinate(x: 6.737427, y: -2.0833564, z: 0.0)
+Timestamp: 1749681974.718429
+Position: Coordinate(x: 6.7374263, y: -3.7565396, z: 0.0)
+Timestamp: 1749681974.964695
+Position: Coordinate(x: 6.7374263, y: -3.7565396, z: 0.0)
+Timestamp: 1749681974.964977
+Position: Coordinate(x: 6.7374263, y: -3.7565396, z: 0.0)
+Timestamp: 1749681974.965178
+Position: Coordinate(x: 6.7374263, y: -3.7565396, z: 0.0)
+Timestamp: 1749681974.9653711
+Position: Coordinate(x: 6.803115, y: -3.7565408, z: 0.0)
+Timestamp: 1749681975.02545
+Position: Coordinate(x: 10.615571, y: 1.2993299, z: 4.5565352)
+Timestamp: 1749681975.2018518
+Position: Coordinate(x: 10.615571, y: 1.2993299, z: 4.5565352)
+Timestamp: 1749681975.202137
+Position: Coordinate(x: 10.950152, y: 1.3629103, z: 4.4258327)
+Timestamp: 1749681975.2796059
+Position: Coordinate(x: 10.950152, y: 1.3629103, z: 4.4258327)
+Timestamp: 1749681975.279842
+Position: Coordinate(x: 10.950152, y: 1.3629103, z: 4.4258327)
+Timestamp: 1749681975.280098
+Position: Coordinate(x: 10.950152, y: 1.3629103, z: 4.4258327)
+Timestamp: 1749681975.280291
+Position: Coordinate(x: 10.950152, y: 1.295574, z: 4.2856584)
+Timestamp: 1749681975.33554
+Position: Coordinate(x: 11.009846, y: 1.3069174, z: 4.2565103)
+Timestamp: 1749681975.585722
+Position: Coordinate(x: 11.009846, y: 1.3069174, z: 4.2565103)
+Timestamp: 1749681975.585942
+Position: Coordinate(x: 11.009846, y: 1.3069174, z: 4.2565103)
+Timestamp: 1749681975.586139
+Position: Coordinate(x: 11.009846, y: 1.3069174, z: 4.2565103)
+Timestamp: 1749681975.58633
+Position: Coordinate(x: 11.009846, y: 1.2162372, z: 4.0515037)
+Timestamp: 1749681975.636744
+Position: Coordinate(x: 11.347642, y: 1.6642032, z: 3.5927463)
+Timestamp: 1749681975.6858292
+Position: Coordinate(x: 11.347642, y: 1.6642032, z: 3.5927463)
+Timestamp: 1749681975.686048
+Position: Coordinate(x: 11.347642, y: 1.6273911, z: 3.4921274)
+Timestamp: 1749681975.945754
+Position: Coordinate(x: 11.475027, y: 1.7963226, z: 3.2393267)
+Timestamp: 1749681976.009172
+Position: Coordinate(x: 11.475027, y: 1.7963226, z: 3.2393267)
+Timestamp: 1749681976.0092878
+Position: Coordinate(x: 6.950028, y: 0.93645203, z: 0.0)
+Timestamp: 1749681976.046164
+Position: Coordinate(x: 8.390104, y: 1.2101041, z: 3.7979512)
+Timestamp: 1749681976.0464602
+Position: Coordinate(x: 8.390104, y: 1.2101041, z: 3.7979512)
+Timestamp: 1749681976.046661
+Position: Coordinate(x: 8.456602, y: 1.1345544, z: 3.5896459)
+Timestamp: 1749681976.26319
+Position: Coordinate(x: 8.456602, y: 1.0987794, z: 3.6080656)
+Timestamp: 1749681976.335196
+Position: Coordinate(x: 8.456602, y: 1.0987794, z: 3.6080656)
+Timestamp: 1749681976.335462
+Position: Coordinate(x: 9.027306, y: 1.2072293, z: 3.8273335)
+Timestamp: 1749681976.346658
+Position: Coordinate(x: 9.027306, y: 1.2072293, z: 3.8273335)
+Timestamp: 1749681976.346942
+Position: Coordinate(x: 9.027306, y: 1.2072293, z: 3.8273335)
+Timestamp: 1749681976.347137
+Position: Coordinate(x: 9.077464, y: 1.1502434, z: 3.6601262)
+Timestamp: 1749681976.565866
+Position: Coordinate(x: 9.077464, y: 1.1732827, z: 3.64809)
+Timestamp: 1749681976.636393
+Position: Coordinate(x: 9.077464, y: 1.1732827, z: 3.64809)
+Timestamp: 1749681976.6366072
+Position: Coordinate(x: 9.515697, y: 1.2565596, z: 3.7090101)
+Timestamp: 1749681976.646805
+Position: Coordinate(x: 9.515697, y: 1.2565596, z: 3.7090101)
+Timestamp: 1749681976.647025
+Position: Coordinate(x: 9.515697, y: 1.2565596, z: 3.7090101)
+Timestamp: 1749681976.647286
+Position: Coordinate(x: 9.525198, y: 1.2457665, z: 3.6749935)
+Timestamp: 1749681976.875527
+Position: Coordinate(x: 9.525198, y: 1.2974591, z: 3.6455183)
+Timestamp: 1749681976.953043
+Position: Coordinate(x: 9.525198, y: 1.2974591, z: 3.6455183)
+Timestamp: 1749681976.953259
+Position: Coordinate(x: 9.969282, y: 1.3818469, z: 3.6128392)
+Timestamp: 1749681977.0342898
+Position: Coordinate(x: 9.969282, y: 1.3818469, z: 3.6128392)
+Timestamp: 1749681977.034519
+Position: Coordinate(x: 9.969282, y: 1.3818469, z: 3.6128392)
+Timestamp: 1749681977.03478
+Position: Coordinate(x: 11.509317, y: -0.36781514, z: 0.0)
+Timestamp: 1749681977.178921
+Position: Coordinate(x: 12.326464, y: -1.2961923, z: 0.0)
+Timestamp: 1749681977.1792588
+Position: Coordinate(x: 12.326464, y: -1.2961923, z: 0.0)
+Timestamp: 1749681977.1794639
+Position: Coordinate(x: 12.326464, y: -1.2961923, z: 0.0)
+Timestamp: 1749681977.179656
+Position: Coordinate(x: 10.014213, y: -1.296192, z: 3.4539433)
+Timestamp: 1749681977.1907902
+Position: Coordinate(x: 8.899031, y: -2.7750835, z: 0.0)
+Timestamp: 1749681977.33632
+Position: Coordinate(x: 8.899031, y: -2.7750835, z: 0.0)
+Timestamp: 1749681977.3365521
+Position: Coordinate(x: 8.899031, y: -2.7750835, z: 0.0)
+Timestamp: 1749681977.336752
+Position: Coordinate(x: 8.899031, y: -2.435594, z: 0.0)
+Timestamp: 1749681977.4862552
+Position: Coordinate(x: 8.899031, y: -2.435594, z: 0.0)
+Timestamp: 1749681977.486475
+Position: Coordinate(x: 8.899031, y: -2.435594, z: 0.0)
+Timestamp: 1749681977.486675
+Position: Coordinate(x: 8.899031, y: -2.435594, z: 0.0)
+Timestamp: 1749681977.486867
+Position: Coordinate(x: 8.948513, y: -2.4355955, z: 0.0)
+Timestamp: 1749681977.492734
+Position: Coordinate(x: 8.165352, y: -3.474178, z: 0.0)
+Timestamp: 1749681977.637279
+Position: Coordinate(x: 8.165352, y: -3.474178, z: 0.0)
+Timestamp: 1749681977.637512
+Position: Coordinate(x: 8.165352, y: -3.474178, z: 0.0)
+Timestamp: 1749681977.637716
+Position: Coordinate(x: 8.192992, y: -3.474179, z: 0.0)
+Timestamp: 1749681977.803473
+Position: Coordinate(x: 9.402647, y: -1.8699987, z: 2.205177)
+Timestamp: 1749681977.941876
+Position: Coordinate(x: 9.402647, y: -1.8699987, z: 2.205177)
+Timestamp: 1749681977.942112
+Position: Coordinate(x: 9.402647, y: -1.8699987, z: 2.205177)
+Timestamp: 1749681977.9423141
+Position: Coordinate(x: 9.464243, y: -1.869999, z: 0.0)
+Timestamp: 1749681978.1403399
+Position: Coordinate(x: 8.965525, y: -2.5313716, z: 0.0)
+Timestamp: 1749681978.2535338
+Position: Coordinate(x: 8.965525, y: -2.5313716, z: 0.0)
+Timestamp: 1749681978.253818
+Position: Coordinate(x: 8.965525, y: -2.5313716, z: 0.0)
+Timestamp: 1749681978.2540221
+Position: Coordinate(x: 8.993649, y: -2.531372, z: 0.0)
+Timestamp: 1749681978.4482322
+Position: Coordinate(x: 8.993649, y: -2.5313716, z: 0.0)
+Timestamp: 1749681978.6199741
+Position: Coordinate(x: 8.7169895, y: -2.8982627, z: 0.0)
+Timestamp: 1749681978.620199
+Position: Coordinate(x: 8.7169895, y: -2.8982627, z: 0.0)
+Timestamp: 1749681978.62035
+Position: Coordinate(x: 8.74061, y: -2.8982627, z: 0.0)
+Timestamp: 1749681978.765039
+Position: Coordinate(x: 8.740609, y: -2.4289162, z: 0.0)
+Timestamp: 1749681978.7988648
+Position: Coordinate(x: 8.740609, y: -2.4289162, z: 0.0)
+Timestamp: 1749681978.799149
+Position: Coordinate(x: 8.740609, y: -2.4289162, z: 0.0)
+Timestamp: 1749681978.799344
+Position: Coordinate(x: 8.740609, y: -2.4289162, z: 0.0)
+Timestamp: 1749681978.799531
+Position: Coordinate(x: 8.763922, y: -2.4289172, z: 0.0)
+Timestamp: 1749681979.075453
+Position: Coordinate(x: 8.779542, y: -2.428918, z: 0.0)
+Timestamp: 1749681979.382494
+Position: Coordinate(x: 8.801132, y: -2.4289172, z: 0.0)
+Timestamp: 1749681979.684186
+Position: Coordinate(x: 8.817617, y: -2.4289172, z: 0.0)
+Timestamp: 1749681979.998914
+Position: Coordinate(x: 8.819456, y: -2.4289172, z: 0.0)
+Timestamp: 1749681980.307415
+Position: Coordinate(x: 8.819456, y: -2.4289162, z: 0.0)
+Timestamp: 1749681980.418726
+Position: Coordinate(x: 8.819456, y: -1.8108674, z: 0.0)
+Timestamp: 1749681980.419008
+Position: Coordinate(x: 8.819456, y: -1.8108674, z: 0.0)
+Timestamp: 1749681980.419203
+Position: Coordinate(x: 8.819456, y: -1.8108674, z: 0.0)
+Timestamp: 1749681980.419395
+Position: Coordinate(x: 8.819456, y: -1.8108672, z: 0.0)
+Timestamp: 1749681980.615813
+Position: Coordinate(x: 8.819391, y: -1.8108664, z: 0.0)
+Timestamp: 1749681980.933069
+Position: Coordinate(x: 8.819389, y: -1.8108674, z: 0.0)
+Timestamp: 1749681981.136949
+Position: Coordinate(x: 8.819391, y: -1.6979307, z: 0.0)
+Timestamp: 1749681981.137223
+Position: Coordinate(x: 8.819391, y: -1.6979307, z: 0.0)
+Timestamp: 1749681981.137422
+Position: Coordinate(x: 8.819391, y: -1.6979307, z: 0.0)
+Timestamp: 1749681981.137611
+Position: Coordinate(x: 8.818146, y: -1.697931, z: 0.0)
+Timestamp: 1749681981.234961
+Position: Coordinate(x: 8.820776, y: -1.6979319, z: 0.0)
+Timestamp: 1749681981.560426
+Position: Coordinate(x: 8.820776, y: -1.6979319, z: 0.0)
+Timestamp: 1749681981.866993
+Position: Coordinate(x: 8.820776, y: -1.7180994, z: 0.0)
+Timestamp: 1749681982.038475
+Position: Coordinate(x: 8.820776, y: -1.7180994, z: 0.0)
+Timestamp: 1749681982.0387712
+Position: Coordinate(x: 8.820776, y: -1.7180994, z: 0.0)
+Timestamp: 1749681982.038974
+Position: Coordinate(x: 8.820776, y: -1.7180994, z: 0.0)
+Timestamp: 1749681982.03917
+Position: Coordinate(x: 8.820971, y: -1.7181001, z: 0.0)
+Timestamp: 1749681982.172553
+Position: Coordinate(x: 8.816363, y: -1.7181001, z: 0.0)
+Timestamp: 1749681982.4839768
+Position: Coordinate(x: 8.816363, y: -1.7180994, z: 0.0)
+Timestamp: 1749681982.778763
+Position: Coordinate(x: 8.929585, y: -1.5679487, z: 0.0)
+Timestamp: 1749681982.779049
+Position: Coordinate(x: 8.929585, y: -1.5679487, z: 0.0)
+Timestamp: 1749681982.7792501
+Position: Coordinate(x: 8.923711, y: -1.5679489, z: 0.0)
+Timestamp: 1749681982.820737
+Position: Coordinate(x: 8.90716, y: -1.5679489, z: 0.0)
+Timestamp: 1749681983.124546
+Position: Coordinate(x: 8.866888, y: -1.5679498, z: 0.0)
+Timestamp: 1749681983.425657
+Position: Coordinate(x: 8.866888, y: 1.0130213, z: 0.0)
+Timestamp: 1749681983.6255789
+Position: Coordinate(x: 8.866888, y: 1.0130213, z: 0.0)
+Timestamp: 1749681983.625856
+Position: Coordinate(x: 8.835568, y: 1.0486047, z: 1.9863443)
+Timestamp: 1749681983.73438
+Position: Coordinate(x: 8.370825, y: 0.96029085, z: 0.0)
+Timestamp: 1749681983.766048
+Position: Coordinate(x: 8.370825, y: 0.96029085, z: 0.0)
+Timestamp: 1749681983.766274
+Position: Coordinate(x: 8.370825, y: 0.96029085, z: 0.0)
+Timestamp: 1749681983.7664762
+Position: Coordinate(x: 8.370826, y: 1.0817063, z: 0.0)
+Timestamp: 1749681983.9344602
+Position: Coordinate(x: 8.370826, y: 1.0817063, z: 0.0)
+Timestamp: 1749681983.934737
+Position: Coordinate(x: 8.188506, y: 1.0470618, z: 0.0)
+Timestamp: 1749681984.067832
+Position: Coordinate(x: 8.188506, y: 1.0470618, z: 0.0)
+Timestamp: 1749681984.068146
+Position: Coordinate(x: 8.188506, y: 1.0470618, z: 0.0)
+Timestamp: 1749681984.068341
+Position: Coordinate(x: 8.188508, y: 1.1892228, z: 0.0)
+Timestamp: 1749681984.2512321
+Position: Coordinate(x: 8.188508, y: 1.1892228, z: 0.0)
+Timestamp: 1749681984.251503
+Position: Coordinate(x: 8.096459, y: 1.2937996, z: 0.0)
+Timestamp: 1749681984.259527
+Position: Coordinate(x: 8.09646, y: 1.5276951, z: 0.0)
+Timestamp: 1749681984.551542
+Position: Coordinate(x: 8.09646, y: 1.5276951, z: 0.0)
+Timestamp: 1749681984.5517569
+Position: Coordinate(x: 8.013729, y: 1.6216881, z: 0.0)
+Timestamp: 1749681984.618328
+Position: Coordinate(x: 8.013728, y: 1.7402546, z: 0.0)
+Timestamp: 1749681984.868703
+Position: Coordinate(x: 8.013728, y: 1.7402546, z: 0.0)
+Timestamp: 1749681984.868925
+Position: Coordinate(x: 7.950791, y: 1.8117592, z: 1.9246151)
+Timestamp: 1749681984.920373
+Position: Coordinate(x: 7.950791, y: 1.8305106, z: 1.8499275)
+Timestamp: 1749681985.182675
+Position: Coordinate(x: 7.950791, y: 1.8305106, z: 1.8499275)
+Timestamp: 1749681985.182887
+Position: Coordinate(x: 7.8859444, y: 1.9041845, z: 2.3934133)
+Timestamp: 1749681985.235151
+Position: Coordinate(x: 7.8859434, y: 2.1759546, z: 0.0)
+Timestamp: 1749681985.4853292
+Position: Coordinate(x: 7.8859434, y: 2.1759546, z: 0.0)
+Timestamp: 1749681985.4856071
+Position: Coordinate(x: 7.7394047, y: 2.3424406, z: 2.5948124)
+Timestamp: 1749681985.699946
+Position: Coordinate(x: 7.7394047, y: 2.401837, z: 2.4668202)
+Timestamp: 1749681985.794413
+Position: Coordinate(x: 7.7394047, y: 2.401837, z: 2.4668202)
+Timestamp: 1749681985.7946858
+Position: Coordinate(x: 7.457563, y: 2.7220435, z: 3.3580668)
+Timestamp: 1749681986.598761
+Position: Coordinate(x: 7.2417493, y: 2.967234, z: 3.7740998)
+Timestamp: 1749681986.96005
+Position: Coordinate(x: 7.349578, y: 2.9877236, z: 3.8634057)
+Timestamp: 1749681987.078974
+Position: Coordinate(x: 7.349578, y: 2.9877236, z: 3.8634057)
+Timestamp: 1749681987.0792642
+Position: Coordinate(x: 7.349578, y: 2.9877236, z: 3.8634057)
+Timestamp: 1749681987.0794802
+Position: Coordinate(x: 7.349578, y: 2.9877236, z: 3.8634057)
+Timestamp: 1749681987.079669
+Position: Coordinate(x: 7.349577, y: 3.1215265, z: 4.092645)
+Timestamp: 1749681987.2672172
+Position: Coordinate(x: 7.839592, y: 3.7713573, z: 3.6234097)
+Timestamp: 1749681987.3519568
+Position: Coordinate(x: 7.839592, y: 3.7713573, z: 3.6234097)
+Timestamp: 1749681987.3522658
+Position: Coordinate(x: 6.5621824, y: 3.5286138, z: 0.0)
+Timestamp: 1749681987.386273
+Position: Coordinate(x: 6.5621824, y: 3.5286138, z: 0.0)
+Timestamp: 1749681987.386496
+Position: Coordinate(x: 6.5621824, y: 3.5286138, z: 0.0)
+Timestamp: 1749681987.3866901
+Position: Coordinate(x: 6.5621824, y: 3.5286138, z: 0.0)
+Timestamp: 1749681987.386876
+Position: Coordinate(x: 6.5621834, y: 3.6915514, z: 2.4702628)
+Timestamp: 1749681987.571844
+Position: Coordinate(x: 6.789249, y: 3.9926736, z: 1.8830607)
+Timestamp: 1749681987.6737928
+Position: Coordinate(x: 6.789249, y: 3.9926736, z: 1.8830607)
+Timestamp: 1749681987.674079
+Position: Coordinate(x: 6.47284, y: 3.932548, z: 0.0)
+Timestamp: 1749681987.700901
+Position: Coordinate(x: 6.47284, y: 3.932548, z: 0.0)
+Timestamp: 1749681987.701119
+Position: Coordinate(x: 6.47284, y: 3.932548, z: 0.0)
+Timestamp: 1749681987.701345
+Position: Coordinate(x: 6.47284, y: 3.932548, z: 0.0)
+Timestamp: 1749681987.701539
+Position: Coordinate(x: 6.5700397, y: 4.061448, z: 0.0)
+Timestamp: 1749681987.983428
+Position: Coordinate(x: 6.5700397, y: 4.061448, z: 0.0)
+Timestamp: 1749681987.983645
+Position: Coordinate(x: 6.57004, y: 4.0614495, z: 0.0)
+Timestamp: 1749681988.003057
+Position: Coordinate(x: 6.438514, y: 4.036455, z: 0.0)
+Timestamp: 1749681988.003278
+Position: Coordinate(x: 6.438514, y: 4.036455, z: 0.0)
+Timestamp: 1749681988.003469
+Position: Coordinate(x: 6.438514, y: 4.036455, z: 0.0)
+Timestamp: 1749681988.003656
+Position: Coordinate(x: 6.4927526, y: 4.108383, z: 0.0)
+Timestamp: 1749681988.300545
+Position: Coordinate(x: 6.4927526, y: 4.108383, z: 0.0)
+Timestamp: 1749681988.300819
+Position: Coordinate(x: 6.4927526, y: 4.108383, z: 0.0)
+Timestamp: 1749681988.305249
+Position: Coordinate(x: 6.3706126, y: 4.0851736, z: 0.0)
+Timestamp: 1749681988.3055348
+Position: Coordinate(x: 6.3706126, y: 4.0851736, z: 0.0)
+Timestamp: 1749681988.305739
+Position: Coordinate(x: 6.3706126, y: 4.0851736, z: 0.0)
+Timestamp: 1749681988.305937
+Position: Coordinate(x: 6.4774127, y: 4.226806, z: 0.0)
+Timestamp: 1749681988.603302
+Position: Coordinate(x: 6.4774127, y: 4.226806, z: 0.0)
+Timestamp: 1749681988.603568
+Position: Coordinate(x: 6.4054008, y: 4.213123, z: 0.0)
+Timestamp: 1749681988.620048
+Position: Coordinate(x: 6.4054008, y: 4.213123, z: 0.0)
+Timestamp: 1749681988.6202688
+Position: Coordinate(x: 6.4054008, y: 4.213123, z: 0.0)
+Timestamp: 1749681988.6204638
+Position: Coordinate(x: 6.4054008, y: 4.213123, z: 0.0)
+Timestamp: 1749681988.6206532
+Position: Coordinate(x: 6.4054, y: 5.0611987, z: 2.2218475)
+Timestamp: 1749681988.7179341
+Position: Coordinate(x: 6.4054, y: 5.0611987, z: 2.2218475)
+Timestamp: 1749681988.718305
+Position: Coordinate(x: 6.4054, y: 5.0611987, z: 2.2218475)
+Timestamp: 1749681988.718545
+Position: Coordinate(x: 6.4054008, y: 5.0611987, z: 2.2218451)
+Timestamp: 1749681988.9201732
+Position: Coordinate(x: 6.485852, y: 5.061199, z: 0.0)
+Timestamp: 1749681988.920383
+Position: Coordinate(x: 6.485852, y: 5.061199, z: 0.0)
+Timestamp: 1749681988.92058
+Position: Coordinate(x: 6.4106703, y: 5.146614, z: 0.0)
+Timestamp: 1749681988.920773
+Position: Coordinate(x: 6.4106703, y: 5.146614, z: 0.0)
+Timestamp: 1749681988.920964
+Position: Coordinate(x: 6.4106703, y: 5.146614, z: 0.0)
+Timestamp: 1749681988.921216
+Position: Coordinate(x: 6.4106708, y: 5.238999, z: 1.7447941)
+Timestamp: 1749681988.939676
+Position: Coordinate(x: 6.4841857, y: 5.3364906, z: 0.0)
+Timestamp: 1749681989.224755
+Position: Coordinate(x: 6.476808, y: 5.3350887, z: 0.0)
+Timestamp: 1749681989.224977
+Position: Coordinate(x: 6.476808, y: 5.3350887, z: 0.0)
+Timestamp: 1749681989.225174
+Position: Coordinate(x: 6.476808, y: 5.3350887, z: 0.0)
+Timestamp: 1749681989.225436
+Position: Coordinate(x: 6.476808, y: 5.3350887, z: 0.0)
+Timestamp: 1749681989.225644
+Position: Coordinate(x: 6.476808, y: 5.3350887, z: 0.0)
+Timestamp: 1749681989.225831
+Position: Coordinate(x: 6.4001527, y: 5.3205233, z: 0.0)
+Timestamp: 1749681989.5294309
+Position: Coordinate(x: 6.4524536, y: 5.389881, z: 0.0)
+Timestamp: 1749681989.529652
+Position: Coordinate(x: 6.4524536, y: 5.389881, z: 0.0)
+Timestamp: 1749681989.5298529
+Position: Coordinate(x: 6.4524546, y: 5.389882, z: 0.0)
+Timestamp: 1749681989.530048
+Position: Coordinate(x: 6.4524546, y: 5.389882, z: 0.0)
+Timestamp: 1749681989.5302482
+Position: Coordinate(x: 6.4524546, y: 5.389882, z: 0.0)
+Timestamp: 1749681989.530432
+Position: Coordinate(x: 6.4263644, y: 5.3849244, z: 0.0)
+Timestamp: 1749681989.839521
+Position: Coordinate(x: 6.4574575, y: 5.426159, z: 0.0)
+Timestamp: 1749681989.83973
+Position: Coordinate(x: 6.4574575, y: 5.426159, z: 0.0)
+Timestamp: 1749681989.839933
+Position: Coordinate(x: 6.4574585, y: 5.4261594, z: 0.0)
+Timestamp: 1749681989.840125
+Position: Coordinate(x: 6.4574585, y: 5.4261594, z: 0.0)
+Timestamp: 1749681989.840344
+Position: Coordinate(x: 6.4574585, y: 5.4261594, z: 0.0)
+Timestamp: 1749681989.8405309
+Position: Coordinate(x: 6.520831, y: 5.5102005, z: 0.0)
+Timestamp: 1749681990.1516352
+Position: Coordinate(x: 6.520831, y: 5.5102005, z: 0.0)
+Timestamp: 1749681990.151845
+Position: Coordinate(x: 6.520831, y: 5.8323255, z: 0.0)
+Timestamp: 1749681990.301662
+Position: Coordinate(x: 6.520831, y: 5.8323255, z: 0.0)
+Timestamp: 1749681990.3018842
+Position: Coordinate(x: 6.520831, y: 5.8323255, z: 0.0)
+Timestamp: 1749681990.302081
+Position: Coordinate(x: 6.5831227, y: 5.8323255, z: 0.0)
+Timestamp: 1749681990.461144
+Position: Coordinate(x: 6.5831227, y: 5.8323255, z: 0.0)
+Timestamp: 1749681990.461412
+Position: Coordinate(x: 6.583123, y: 5.8323255, z: 0.0)
+Timestamp: 1749681990.498117
+Position: Coordinate(x: 6.7005854, y: 5.6988745, z: 0.0)
+Timestamp: 1749681990.4984
+Position: Coordinate(x: 6.7005854, y: 5.6988745, z: 0.0)
+Timestamp: 1749681990.498555
+Position: Coordinate(x: 6.7005854, y: 5.6988745, z: 0.0)
+Timestamp: 1749681990.498695
+Position: Coordinate(x: 6.750534, y: 5.698875, z: 0.0)
+Timestamp: 1749681990.771266
+Position: Coordinate(x: 6.750534, y: 5.698875, z: 0.0)
+Timestamp: 1749681990.771487
+Position: Coordinate(x: 6.9630003, y: 5.457487, z: 0.0)
+Timestamp: 1749681990.8569689
+Position: Coordinate(x: 6.9630003, y: 5.457487, z: 0.0)
+Timestamp: 1749681990.857249
+Position: Coordinate(x: 6.9630003, y: 5.457487, z: 0.0)
+Timestamp: 1749681990.857446
+Position: Coordinate(x: 6.9630003, y: 5.457487, z: 0.0)
+Timestamp: 1749681990.857633
+Position: Coordinate(x: 6.9863496, y: 5.4574876, z: 0.0)
+Timestamp: 1749681991.075875
+Position: Coordinate(x: 6.9863496, y: 5.4574876, z: 0.0)
+Timestamp: 1749681991.076159
+Position: Coordinate(x: 7.0314565, y: 5.4062414, z: 0.0)
+Timestamp: 1749681991.165114
+Position: Coordinate(x: 7.0314565, y: 5.4062414, z: 0.0)
+Timestamp: 1749681991.165329
+Position: Coordinate(x: 7.0314565, y: 5.4062414, z: 0.0)
+Timestamp: 1749681991.165585
+Position: Coordinate(x: 7.0314565, y: 5.4062414, z: 0.0)
+Timestamp: 1749681991.1657748
+Position: Coordinate(x: 7.0308633, y: 5.406242, z: 0.0)
+Timestamp: 1749681991.3995051
+Position: Coordinate(x: 7.0308633, y: 5.406242, z: 0.0)
+Timestamp: 1749681991.3997111
+Position: Coordinate(x: 7.019888, y: 5.418712, z: 0.0)
+Timestamp: 1749681991.471472
+Position: Coordinate(x: 7.019888, y: 5.418712, z: 0.0)
+Timestamp: 1749681991.471751
+Position: Coordinate(x: 7.019888, y: 5.418712, z: 0.0)
+Timestamp: 1749681991.471939
+Position: Coordinate(x: 7.019888, y: 5.418712, z: 0.0)
+Timestamp: 1749681991.472121
+Position: Coordinate(x: 7.0044336, y: 5.418712, z: 0.0)
+Timestamp: 1749681991.72366
+Position: Coordinate(x: 7.0044336, y: 5.418712, z: 0.0)
+Timestamp: 1749681991.723864
+Position: Coordinate(x: 7.0044336, y: 5.418712, z: 0.0)
+Timestamp: 1749681991.9385428
+Position: Coordinate(x: 6.9000936, y: 5.537255, z: 0.0)
+Timestamp: 1749681991.938842
+Position: Coordinate(x: 6.9000936, y: 5.537255, z: 0.0)
+Timestamp: 1749681991.9390368
+Position: Coordinate(x: 6.9000936, y: 5.537255, z: 0.0)
+Timestamp: 1749681991.939223
+Position: Coordinate(x: 6.887814, y: 5.537255, z: 0.0)
+Timestamp: 1749681992.024448
+Position: Coordinate(x: 6.887814, y: 5.537255, z: 0.0)
+Timestamp: 1749681992.024538
+Position: Coordinate(x: 6.819248, y: 5.6151543, z: 0.0)
+Timestamp: 1749681992.2406921
+Position: Coordinate(x: 6.819248, y: 5.6151543, z: 0.0)
+Timestamp: 1749681992.240975
+Position: Coordinate(x: 6.819248, y: 5.6151543, z: 0.0)
+Timestamp: 1749681992.2411718
+Position: Coordinate(x: 6.819248, y: 5.6151543, z: 0.0)
+Timestamp: 1749681992.241362
+Position: Coordinate(x: 6.8192472, y: 5.6151543, z: 0.0)
+Timestamp: 1749681992.281468
+Position: Coordinate(x: 6.8192472, y: 7.2777953, z: 2.3223712)
+Timestamp: 1749681992.281754
+Position: Coordinate(x: 6.8192472, y: 7.2777953, z: 2.3223712)
+Timestamp: 1749681992.281959
+Position: Coordinate(x: 6.80691, y: 7.277796, z: 2.4120615)
+Timestamp: 1749681992.338605
+Position: Coordinate(x: 6.80691, y: 7.277796, z: 2.4120615)
+Timestamp: 1749681992.338872
+Position: Coordinate(x: 7.733221, y: 6.2253966, z: 2.7363315)
+Timestamp: 1749681992.359468
+Position: Coordinate(x: 7.7332196, y: 6.191224, z: 2.8897295)
+Timestamp: 1749681992.64136
+Position: Coordinate(x: 7.7332196, y: 6.191224, z: 2.8897295)
+Timestamp: 1749681992.641584
+Position: Coordinate(x: 6.776832, y: 6.0094852, z: 0.0)
+Timestamp: 1749681992.657213
+Position: Coordinate(x: 6.5523224, y: 5.9668217, z: 0.0)
+Timestamp: 1749681992.657487
+Position: Coordinate(x: 6.5523224, y: 5.9668217, z: 0.0)
+Timestamp: 1749681992.657685
+Position: Coordinate(x: 6.5523224, y: 5.9668217, z: 0.0)
+Timestamp: 1749681992.6578789
+Position: Coordinate(x: 6.532503, y: 5.94054, z: 0.0)
+Timestamp: 1749681992.956828
+Position: Coordinate(x: 6.532503, y: 5.94054, z: 0.0)
+Timestamp: 1749681992.9570498
+Position: Coordinate(x: 6.4229035, y: 5.919713, z: 0.0)
+Timestamp: 1749681992.965229
+Position: Coordinate(x: 6.4229035, y: 5.919713, z: 0.0)
+Timestamp: 1749681992.9655209
+Position: Coordinate(x: 6.4229035, y: 5.919713, z: 0.0)
+Timestamp: 1749681992.9657211
+Position: Coordinate(x: 6.4229035, y: 5.919713, z: 0.0)
+Timestamp: 1749681992.965924
+Position: Coordinate(x: 6.4229035, y: 6.328471, z: 0.0)
+Timestamp: 1749681993.25816
+Position: Coordinate(x: 6.4229035, y: 6.3284717, z: 0.0)
+Timestamp: 1749681993.265558
+Position: Coordinate(x: 6.376083, y: 6.266381, z: 0.0)
+Timestamp: 1749681993.265768
+Position: Coordinate(x: 6.376083, y: 6.266381, z: 0.0)
+Timestamp: 1749681993.2659822
+Position: Coordinate(x: 6.1805906, y: 6.229232, z: 0.0)
+Timestamp: 1749681993.2662392
+Position: Coordinate(x: 6.1805906, y: 6.229232, z: 0.0)
+Timestamp: 1749681993.2664409
+Position: Coordinate(x: 6.1805906, y: 6.229232, z: 0.0)
+Timestamp: 1749681993.266625
+Position: Coordinate(x: 6.1805906, y: 6.33781, z: 0.0)
+Timestamp: 1749681993.562396
+Position: Coordinate(x: 6.1058936, y: 6.2387505, z: 0.0)
+Timestamp: 1749681993.569641
+Position: Coordinate(x: 5.966741, y: 6.212309, z: 0.0)
+Timestamp: 1749681993.5698562
+Position: Coordinate(x: 5.96674, y: 6.212308, z: 0.0)
+Timestamp: 1749681993.570056
+Position: Coordinate(x: 5.966741, y: 6.212309, z: 0.0)
+Timestamp: 1749681993.5702581
+Position: Coordinate(x: 5.966741, y: 6.212309, z: 0.0)
+Timestamp: 1749681993.570461
+Position: Coordinate(x: 5.966741, y: 6.212309, z: 0.0)
+Timestamp: 1749681993.5706449
+Position: Coordinate(x: 5.8768883, y: 6.093152, z: 0.0)
+Timestamp: 1749681993.875865
+Position: Coordinate(x: 5.8768883, y: 6.093152, z: 0.0)
+Timestamp: 1749681993.8760772
+Position: Coordinate(x: 5.6944523, y: 6.058485, z: 0.0)
+Timestamp: 1749681993.8763309
+Position: Coordinate(x: 5.6944523, y: 6.058485, z: 0.0)
+Timestamp: 1749681993.8765259
+Position: Coordinate(x: 5.6944523, y: 6.058485, z: 0.0)
+Timestamp: 1749681993.8767262
+Position: Coordinate(x: 5.6944523, y: 6.058485, z: 0.0)
+Timestamp: 1749681993.8769112
+Position: Coordinate(x: 5.638364, y: 5.984104, z: 0.0)
+Timestamp: 1749681994.1869478
+Position: Coordinate(x: 5.4928994, y: 5.9564624, z: 0.0)
+Timestamp: 1749681994.1871572
+Position: Coordinate(x: 5.4928994, y: 5.956462, z: 0.0)
+Timestamp: 1749681994.187352
+Position: Coordinate(x: 5.4928994, y: 5.9564624, z: 0.0)
+Timestamp: 1749681994.1875548
+Position: Coordinate(x: 5.4928994, y: 5.9564624, z: 0.0)
+Timestamp: 1749681994.187739
+Position: Coordinate(x: 5.4928994, y: 5.9564624, z: 0.0)
+Timestamp: 1749681994.187949
+Position: Coordinate(x: 5.4928994, y: 5.9564624, z: 0.0)
+Timestamp: 1749681994.4920301
+Position: Coordinate(x: 5.4002395, y: 5.833582, z: 0.0)
+Timestamp: 1749681994.492235
+Position: Coordinate(x: 5.4002395, y: 5.833582, z: 0.0)
+Timestamp: 1749681994.492495
+Position: Coordinate(x: 5.298812, y: 5.814308, z: 0.0)
+Timestamp: 1749681994.4926848
+Position: Coordinate(x: 5.298812, y: 5.814308, z: 0.0)
+Timestamp: 1749681994.492879
+Position: Coordinate(x: 5.298812, y: 5.814308, z: 0.0)
+Timestamp: 1749681994.4930592
+Position: Coordinate(x: 5.202741, y: 5.7960525, z: 0.0)
+Timestamp: 1749681994.7954578
+Position: Coordinate(x: 5.202741, y: 5.7960525, z: 0.0)
+Timestamp: 1749681994.795737
+Position: Coordinate(x: 5.202741, y: 5.7960525, z: 0.0)
+Timestamp: 1749681994.795939
+Position: Coordinate(x: 5.202741, y: 5.7960525, z: 0.0)
+Timestamp: 1749681994.796132
+Position: Coordinate(x: 5.1089926, y: 5.6717267, z: 0.0)
+Timestamp: 1749681994.801537
+Position: Coordinate(x: 5.1089926, y: 5.6717267, z: 0.0)
+Timestamp: 1749681994.801731
+Position: Coordinate(x: 4.9789658, y: 5.647019, z: 0.0)
+Timestamp: 1749681995.098465
+Position: Coordinate(x: 4.9789658, y: 5.647019, z: 0.0)
+Timestamp: 1749681995.098699
+Position: Coordinate(x: 4.9789658, y: 5.647019, z: 0.0)
+Timestamp: 1749681995.098901
+Position: Coordinate(x: 4.9789658, y: 5.647019, z: 0.0)
+Timestamp: 1749681995.0990958
+Position: Coordinate(x: 4.9284673, y: 5.5800505, z: 0.0)
+Timestamp: 1749681995.1090121
+Position: Coordinate(x: 4.9284673, y: 5.5800505, z: 0.0)
+Timestamp: 1749681995.1093168
+Position: Coordinate(x: 4.9284678, y: 5.5800514, z: 0.0)
+Timestamp: 1749681995.407212
+Position: Coordinate(x: 4.8091507, y: 5.5573773, z: 0.0)
+Timestamp: 1749681995.407507
+Position: Coordinate(x: 4.8091507, y: 5.5573773, z: 0.0)
+Timestamp: 1749681995.4077082
+Position: Coordinate(x: 4.8091507, y: 5.5573773, z: 0.0)
+Timestamp: 1749681995.407899
+Position: Coordinate(x: 4.7566667, y: 5.4877753, z: 0.0)
+Timestamp: 1749681995.4237561
+Position: Coordinate(x: 4.7566667, y: 5.4877753, z: 0.0)
+Timestamp: 1749681995.4239721
+Position: Coordinate(x: 4.701312, y: 5.4772573, z: 0.0)
+Timestamp: 1749681995.7154531
+Position: Coordinate(x: 4.701312, y: 5.4772573, z: 0.0)
+Timestamp: 1749681995.7157269
+Position: Coordinate(x: 4.701312, y: 5.4772573, z: 0.0)
+Timestamp: 1749681995.7159262
+Position: Coordinate(x: 4.701312, y: 5.4772573, z: 0.0)
+Timestamp: 1749681995.716114
+Position: Coordinate(x: 4.701312, y: 5.4772563, z: 0.0)
+Timestamp: 1749681995.740563
+Position: Coordinate(x: 4.6017714, y: 5.3452525, z: 0.0)
+Timestamp: 1749681995.7408218
+Position: Coordinate(x: 4.553301, y: 5.3360424, z: 0.0)
+Timestamp: 1749681996.024257
+Position: Coordinate(x: 4.553301, y: 5.3360424, z: 0.0)
+Timestamp: 1749681996.024478
+Position: Coordinate(x: 4.553301, y: 5.3360424, z: 0.0)
+Timestamp: 1749681996.024675
+Position: Coordinate(x: 4.553301, y: 5.3360424, z: 0.0)
+Timestamp: 1749681996.024939
+Position: Coordinate(x: 4.4646354, y: 5.2184587, z: 0.0)
+Timestamp: 1749681996.042831
+Position: Coordinate(x: 4.4646354, y: 5.2184587, z: 0.0)
+Timestamp: 1749681996.043036
+Position: Coordinate(x: 4.4685864, y: 5.219209, z: 0.0)
+Timestamp: 1749681996.338667
+Position: Coordinate(x: 4.4685864, y: 5.219209, z: 0.0)
+Timestamp: 1749681996.3388848
+Position: Coordinate(x: 4.4685864, y: 5.219209, z: 0.0)
+Timestamp: 1749681996.3390799
+Position: Coordinate(x: 4.4685864, y: 5.219209, z: 0.0)
+Timestamp: 1749681996.3392692
+Position: Coordinate(x: 4.3924384, y: 5.118226, z: 0.0)
+Timestamp: 1749681996.3576279
+Position: Coordinate(x: 4.3924384, y: 5.118226, z: 0.0)
+Timestamp: 1749681996.35784
+Position: Coordinate(x: 4.3253803, y: 5.105484, z: 0.0)
+Timestamp: 1749681996.640131
+Position: Coordinate(x: 4.3253803, y: 5.105484, z: 0.0)
+Timestamp: 1749681996.640346
+Position: Coordinate(x: 4.3253803, y: 5.105484, z: 0.0)
+Timestamp: 1749681996.640538
+Position: Coordinate(x: 4.3253803, y: 5.105484, z: 0.0)
+Timestamp: 1749681996.640726
+Position: Coordinate(x: 4.2492814, y: 5.0045657, z: 0.0)
+Timestamp: 1749681996.672035
+Position: Coordinate(x: 4.2492814, y: 5.0045657, z: 0.0)
+Timestamp: 1749681996.6722522
+Position: Coordinate(x: 4.214492, y: 4.997955, z: 0.0)
+Timestamp: 1749681996.941263
+Position: Coordinate(x: 4.214492, y: 4.997955, z: 0.0)
+Timestamp: 1749681996.941543
+Position: Coordinate(x: 4.214492, y: 4.997955, z: 0.0)
+Timestamp: 1749681996.941733
+Position: Coordinate(x: 4.214492, y: 4.997955, z: 0.0)
+Timestamp: 1749681996.9419231
+Position: Coordinate(x: 4.119902, y: 4.872516, z: 0.0)
+Timestamp: 1749681996.9768472
+Position: Coordinate(x: 4.119902, y: 4.872516, z: 0.0)
+Timestamp: 1749681996.977054
+Position: Coordinate(x: 4.1199017, y: 4.872515, z: 0.0)
+Timestamp: 1749681997.2583032
+Position: Coordinate(x: 4.05453, y: 4.860093, z: 0.0)
+Timestamp: 1749681997.25857
+Position: Coordinate(x: 4.05453, y: 4.860093, z: 0.0)
+Timestamp: 1749681997.258762
+Position: Coordinate(x: 4.05453, y: 4.860093, z: 0.0)
+Timestamp: 1749681997.2589521
+Position: Coordinate(x: 3.9612563, y: 4.736398, z: 0.0)
+Timestamp: 1749681997.289355
+Position: Coordinate(x: 3.9612563, y: 4.736398, z: 0.0)
+Timestamp: 1749681997.289567
+Position: Coordinate(x: 3.8728411, y: 4.719597, z: 0.0)
+Timestamp: 1749681997.5727491
+Position: Coordinate(x: 3.8728411, y: 4.719597, z: 0.0)
+Timestamp: 1749681997.5729198
+Position: Coordinate(x: 3.8728411, y: 4.719597, z: 0.0)
+Timestamp: 1749681997.573065
+Position: Coordinate(x: 3.8728411, y: 4.719597, z: 0.0)
+Timestamp: 1749681997.573205
+Position: Coordinate(x: 3.8728411, y: 4.719597, z: 0.0)
+Timestamp: 1749681997.591741
+Position: Coordinate(x: 3.7557075, y: 4.5642605, z: 0.0)
+Timestamp: 1749681997.5919619
+Position: Coordinate(x: 3.7557073, y: 6.42659, z: 2.8066444)
+Timestamp: 1749681997.629102
+Position: Coordinate(x: 3.7557073, y: 6.42659, z: 2.8066444)
+Timestamp: 1749681997.6293921
+Position: Coordinate(x: 3.7557073, y: 6.42659, z: 2.8066444)
+Timestamp: 1749681997.62959
+Position: Coordinate(x: 3.7557077, y: 6.4265895, z: 2.806644)
+Timestamp: 1749681997.875318
+Position: Coordinate(x: 3.706552, y: 6.4824357, z: 2.6713853)
+Timestamp: 1749681997.875684
+Position: Coordinate(x: 3.706552, y: 6.4824357, z: 2.6713853)
+Timestamp: 1749681997.875877
+Position: Coordinate(x: 3.706552, y: 6.4824357, z: 2.6713853)
+Timestamp: 1749681997.8760638
+Position: Coordinate(x: 3.7065518, y: 6.482437, z: 2.6713867)
+Timestamp: 1749681997.892467
+Position: Coordinate(x: 3.7065518, y: 6.482437, z: 2.6713867)
+Timestamp: 1749681997.8928552
+Position: Coordinate(x: 3.7065523, y: 5.6450567, z: 0.0)
+Timestamp: 1749681997.935401
+Position: Coordinate(x: 3.7065523, y: 5.6450567, z: 0.0)
+Timestamp: 1749681997.935699
+Position: Coordinate(x: 3.7065523, y: 5.6450567, z: 0.0)
+Timestamp: 1749681997.935905
+Position: Coordinate(x: 3.706552, y: 5.6450567, z: 0.0)
+Timestamp: 1749681998.19228
+Position: Coordinate(x: 3.6613154, y: 5.696451, z: 0.0)
+Timestamp: 1749681998.192595
+Position: Coordinate(x: 3.6613154, y: 5.696451, z: 0.0)
+Timestamp: 1749681998.19279
+Position: Coordinate(x: 3.6613154, y: 5.696451, z: 0.0)
+Timestamp: 1749681998.192976
+Position: Coordinate(x: 3.4923728, y: 5.6964517, z: 1.9081337)
+Timestamp: 1749681998.20222
+Position: Coordinate(x: 3.4923728, y: 5.6964517, z: 1.9081337)
+Timestamp: 1749681998.2024179
+Position: Coordinate(x: 3.4923728, y: 5.810226, z: 2.2096596)
+Timestamp: 1749681998.4182901
+Position: Coordinate(x: 3.4923728, y: 5.810226, z: 2.2096596)
+Timestamp: 1749681998.41857
+Position: Coordinate(x: 3.4923728, y: 5.810226, z: 2.2096596)
+Timestamp: 1749681998.418766
+Position: Coordinate(x: 3.4270844, y: 5.8102274, z: 2.4593787)
+Timestamp: 1749681998.508935
+Position: Coordinate(x: 3.4270844, y: 5.8102274, z: 2.4593787)
+Timestamp: 1749681998.509152
+Position: Coordinate(x: 3.3272874, y: 5.923608, z: 2.0650501)
+Timestamp: 1749681998.509439
+Position: Coordinate(x: 3.3272874, y: 5.923608, z: 2.0650501)
+Timestamp: 1749681998.509634
+Position: Coordinate(x: 3.3272874, y: 5.923608, z: 2.0650501)
+Timestamp: 1749681998.5098128
+Position: Coordinate(x: 3.3272874, y: 5.923608, z: 2.0650501)
+Timestamp: 1749681998.51002
+Position: Coordinate(x: 3.2531545, y: 6.0078316, z: 0.0)
+Timestamp: 1749681998.815453
+Position: Coordinate(x: 3.1410668, y: 6.007832, z: 2.20648)
+Timestamp: 1749681998.815662
+Position: Coordinate(x: 3.1410668, y: 6.007832, z: 2.20648)
+Timestamp: 1749681998.815857
+Position: Coordinate(x: 3.1410668, y: 6.0078316, z: 2.2064795)
+Timestamp: 1749681998.816098
+Position: Coordinate(x: 3.1410668, y: 6.0078316, z: 2.2064795)
+Timestamp: 1749681998.8162909
+Position: Coordinate(x: 3.1410668, y: 6.0078316, z: 2.2064795)
+Timestamp: 1749681998.8165
+Position: Coordinate(x: 3.109521, y: 6.0078316, z: 2.324487)
+Timestamp: 1749681999.126122
+Position: Coordinate(x: 3.109521, y: 6.0078316, z: 2.324487)
+Timestamp: 1749681999.12637
+Position: Coordinate(x: 3.0498705, y: 6.075601, z: 2.020436)
+Timestamp: 1749681999.126631
+Position: Coordinate(x: 3.0498705, y: 6.075601, z: 2.020436)
+Timestamp: 1749681999.126842
+Position: Coordinate(x: 3.0498705, y: 6.075601, z: 2.020436)
+Timestamp: 1749681999.127034
+Position: Coordinate(x: 3.0498705, y: 6.075601, z: 2.020436)
+Timestamp: 1749681999.1272159
+Position: Coordinate(x: 3.0498705, y: 6.075601, z: 2.020436)
+Timestamp: 1749681999.443088
+Position: Coordinate(x: 2.97163, y: 6.1644917, z: 0.0)
+Timestamp: 1749681999.443392
+Position: Coordinate(x: 2.97163, y: 6.1644917, z: 0.0)
+Timestamp: 1749681999.443589
+Position: Coordinate(x: 2.97163, y: 6.1644917, z: 0.0)
+Timestamp: 1749681999.443774
+Position: Coordinate(x: 2.8365986, y: 6.164493, z: 2.1483471)
+Timestamp: 1749681999.44397
+Position: Coordinate(x: 2.8365986, y: 6.164493, z: 2.1483471)
+Timestamp: 1749681999.444193
+Position: Coordinate(x: 2.7772586, y: 6.2319093, z: 1.545771)
+Timestamp: 1749681999.743016
+Position: Coordinate(x: 2.7772586, y: 6.2319093, z: 1.545771)
+Timestamp: 1749681999.743268
+Position: Coordinate(x: 2.7772586, y: 6.2319093, z: 1.545771)
+Timestamp: 1749681999.743554
+Position: Coordinate(x: 2.7772586, y: 6.2319093, z: 1.545771)
+Timestamp: 1749681999.7437701
+Position: Coordinate(x: 2.6516938, y: 6.2319098, z: 2.263724)
+Timestamp: 1749681999.744048
+Position: Coordinate(x: 2.6516938, y: 6.2319098, z: 2.263724)
+Timestamp: 1749681999.7442322
+Position: Coordinate(x: 2.537079, y: 6.362125, z: 0.0)
+Timestamp: 1749682000.0529652
+Position: Coordinate(x: 2.4556408, y: 6.3621244, z: 1.6676099)
+Timestamp: 1749682000.05319
+Position: Coordinate(x: 2.4556408, y: 6.3621244, z: 1.6676099)
+Timestamp: 1749682000.053454
+Position: Coordinate(x: 2.4556413, y: 6.362125, z: 1.6676039)
+Timestamp: 1749682000.053642
+Position: Coordinate(x: 2.4556413, y: 6.362125, z: 1.6676039)
+Timestamp: 1749682000.0538769
+Position: Coordinate(x: 2.4556413, y: 6.362125, z: 1.6676039)
+Timestamp: 1749682000.0541449
+Position: Coordinate(x: 2.4556413, y: 6.362125, z: 1.6676039)
+Timestamp: 1749682000.359923
+Position: Coordinate(x: 2.3955662, y: 6.430376, z: 0.0)
+Timestamp: 1749682000.360201
+Position: Coordinate(x: 2.3955662, y: 6.430376, z: 0.0)
+Timestamp: 1749682000.3603911
+Position: Coordinate(x: 2.3955662, y: 6.430376, z: 0.0)
+Timestamp: 1749682000.360577
+Position: Coordinate(x: 2.2850459, y: 6.4303775, z: 0.0)
+Timestamp: 1749682000.360774
+Position: Coordinate(x: 2.2850459, y: 6.4303775, z: 0.0)
+Timestamp: 1749682000.360955
+Position: Coordinate(x: 2.2850459, y: 6.4303775, z: 0.0)
+Timestamp: 1749682000.665489
+Position: Coordinate(x: 2.2170565, y: 6.430377, z: 1.9760766)
+Timestamp: 1749682000.6656961
+Position: Coordinate(x: 2.1721272, y: 6.481421, z: 0.0)
+Timestamp: 1749682000.66589
+Position: Coordinate(x: 2.1721272, y: 6.481421, z: 0.0)
+Timestamp: 1749682000.66608
+Position: Coordinate(x: 2.1721272, y: 6.481421, z: 0.0)
+Timestamp: 1749682000.666261
+Position: Coordinate(x: 2.1721272, y: 6.481421, z: 0.0)
+Timestamp: 1749682000.666497
+Position: Coordinate(x: 2.1721272, y: 6.4814224, z: 0.0)
+Timestamp: 1749682000.976798
+Position: Coordinate(x: 2.1050525, y: 6.4814215, z: 1.7809882)
+Timestamp: 1749682000.977059
+Position: Coordinate(x: 2.0642035, y: 6.52783, z: 0.0)
+Timestamp: 1749682000.9772592
+Position: Coordinate(x: 2.0642035, y: 6.52783, z: 0.0)
+Timestamp: 1749682000.977448
+Position: Coordinate(x: 2.0642035, y: 6.52783, z: 0.0)
+Timestamp: 1749682000.977629
+Position: Coordinate(x: 2.0642035, y: 6.52783, z: 0.0)
+Timestamp: 1749682000.9778051
+Position: Coordinate(x: 1.9778266, y: 6.52783, z: 1.6272099)
+Timestamp: 1749682001.2831311
+Position: Coordinate(x: 1.9778266, y: 6.52783, z: 1.6272099)
+Timestamp: 1749682001.283351
+Position: Coordinate(x: 1.9778266, y: 6.52783, z: 1.6272136)
+Timestamp: 1749682001.2852712
+Position: Coordinate(x: 1.9611433, y: 6.5467844, z: 0.0)
+Timestamp: 1749682001.285526
+Position: Coordinate(x: 1.9611433, y: 6.5467844, z: 0.0)
+Timestamp: 1749682001.285713
+Position: Coordinate(x: 1.9611433, y: 6.5467844, z: 0.0)
+Timestamp: 1749682001.2859
+Position: Coordinate(x: 1.9611427, y: 7.9559813, z: 2.0062222)
+Timestamp: 1749682001.539472
+Position: Coordinate(x: 1.9611433, y: 7.9559817, z: 2.0062094)
+Timestamp: 1749682001.5905619
+Position: Coordinate(x: 1.8997569, y: 7.874575, z: 2.2360191)
+Timestamp: 1749682001.590786
+Position: Coordinate(x: 1.8881717, y: 7.8723736, z: 2.1372676)
+Timestamp: 1749682001.590932
+Position: Coordinate(x: 1.8881717, y: 7.8723736, z: 2.1372638)
+Timestamp: 1749682001.591069
+Position: Coordinate(x: 1.8881717, y: 7.8723736, z: 2.1372676)
+Timestamp: 1749682001.591203
+Position: Coordinate(x: 1.8881717, y: 7.8723736, z: 2.1372676)
+Timestamp: 1749682001.591358
+Position: Coordinate(x: 1.8881717, y: 7.8723736, z: 2.1372676)
+Timestamp: 1749682001.905552
+Position: Coordinate(x: 1.8527778, y: 7.825436, z: 2.2503061)
+Timestamp: 1749682001.9057631
+Position: Coordinate(x: 1.9035075, y: 7.835076, z: 2.5831442)
+Timestamp: 1749682001.906009
+Position: Coordinate(x: 1.9035075, y: 7.835076, z: 2.5831442)
+Timestamp: 1749682001.9062018
+Position: Coordinate(x: 1.9035075, y: 7.8350763, z: 2.58314)
+Timestamp: 1749682001.90641
+Position: Coordinate(x: 1.9035075, y: 7.835076, z: 2.5831442)
+Timestamp: 1749682001.9065971
+Position: Coordinate(x: 1.9035077, y: 5.600536, z: 0.0)
+Timestamp: 1749682002.181785
+Position: Coordinate(x: 1.9035077, y: 5.600536, z: 0.0)
+Timestamp: 1749682002.1820168
+Position: Coordinate(x: 1.9035077, y: 5.600536, z: 0.0)
+Timestamp: 1749682002.182221
+Position: Coordinate(x: 2.0135038, y: 5.475568, z: 0.0)
+Timestamp: 1749682002.2169461
+Position: Coordinate(x: 1.9154909, y: 5.475568, z: 0.0)
+Timestamp: 1749682002.217156
+Position: Coordinate(x: 1.9154909, y: 5.475568, z: 0.0)
+Timestamp: 1749682002.217355
+Position: Coordinate(x: 1.9154909, y: 5.475568, z: 0.0)
+Timestamp: 1749682002.2175422
+Position: Coordinate(x: 1.9154909, y: 5.475568, z: 0.0)
+Timestamp: 1749682002.217731
+Position: Coordinate(x: 1.9154909, y: 5.475568, z: 0.0)
+Timestamp: 1749682002.217941
+Position: Coordinate(x: 1.9154909, y: 5.475568, z: 0.0)
+Timestamp: 1749682002.523714
+Position: Coordinate(x: 1.7756242, y: 5.475568, z: 1.6450677)
+Timestamp: 1749682002.523977
+Position: Coordinate(x: 1.7756242, y: 5.475568, z: 1.6450677)
+Timestamp: 1749682002.5241709
+Position: Coordinate(x: 1.8421891, y: 5.399942, z: 2.22239)
+Timestamp: 1749682002.524382
+Position: Coordinate(x: 1.8421891, y: 5.399942, z: 2.22239)
+Timestamp: 1749682002.5245662
+Position: Coordinate(x: 1.8421891, y: 5.399942, z: 2.22239)
+Timestamp: 1749682002.524765
+Position: Coordinate(x: 1.8421892, y: 5.041348, z: 0.0)
+Timestamp: 1749682002.575793
+Position: Coordinate(x: 1.8421892, y: 5.041348, z: 0.0)
+Timestamp: 1749682002.576007
+Position: Coordinate(x: 1.8421892, y: 5.041348, z: 0.0)
+Timestamp: 1749682002.5762038
+Position: Coordinate(x: 1.8421891, y: 5.041348, z: 0.0)
+Timestamp: 1749682002.827847
+Position: Coordinate(x: 1.8981731, y: 4.977743, z: 0.0)
+Timestamp: 1749682002.8281221
+Position: Coordinate(x: 1.8981731, y: 4.977743, z: 0.0)
+Timestamp: 1749682002.828316
+Position: Coordinate(x: 1.8981731, y: 4.977743, z: 0.0)
+Timestamp: 1749682002.8285022
+Position: Coordinate(x: 1.8981731, y: 4.977743, z: 0.0)
+Timestamp: 1749682002.828682
+Position: Coordinate(x: 1.9955606, y: 4.977743, z: 0.0)
+Timestamp: 1749682002.828898
+Position: Coordinate(x: 1.9955606, y: 4.786689, z: 0.0)
+Timestamp: 1749682002.8795428
+Position: Coordinate(x: 1.9955606, y: 4.786689, z: 0.0)
+Timestamp: 1749682002.879768
+Position: Coordinate(x: 1.9955606, y: 4.786689, z: 0.0)
+Timestamp: 1749682002.879963
+Position: Coordinate(x: 2.0549135, y: 4.786689, z: 0.0)
+Timestamp: 1749682003.132339
+Position: Coordinate(x: 2.1377354, y: 4.692593, z: 0.0)
+Timestamp: 1749682003.132546
+Position: Coordinate(x: 2.1377354, y: 4.692593, z: 0.0)
+Timestamp: 1749682003.132739
+Position: Coordinate(x: 2.1377354, y: 4.692593, z: 0.0)
+Timestamp: 1749682003.13294
+Position: Coordinate(x: 2.1377354, y: 4.692593, z: 0.0)
+Timestamp: 1749682003.133121
+Position: Coordinate(x: 2.1377354, y: 4.692593, z: 0.0)
+Timestamp: 1749682003.133394
+Position: Coordinate(x: 2.137736, y: 4.692593, z: 0.0)
+Timestamp: 1749682003.369535
+Position: Coordinate(x: 2.1377354, y: 4.5035024, z: 0.0)
+Timestamp: 1749682003.3698258
+Position: Coordinate(x: 2.1377354, y: 4.5035024, z: 0.0)
+Timestamp: 1749682003.370028
+Position: Coordinate(x: 2.1919303, y: 4.5035024, z: 0.0)
+Timestamp: 1749682003.43315
+Position: Coordinate(x: 2.1919303, y: 4.5035024, z: 0.0)
+Timestamp: 1749682003.433353
+Position: Coordinate(x: 2.1919296, y: 4.4333067, z: 0.0)
+Timestamp: 1749682003.674049
+Position: Coordinate(x: 2.1919296, y: 4.4333067, z: 0.0)
+Timestamp: 1749682003.674268
+Position: Coordinate(x: 2.1919296, y: 4.4333067, z: 0.0)
+Timestamp: 1749682003.674463
+Position: Coordinate(x: 2.2414353, y: 4.4333067, z: 0.0)
+Timestamp: 1749682003.734065
+Position: Coordinate(x: 2.2414353, y: 4.4333067, z: 0.0)
+Timestamp: 1749682003.734329
+Position: Coordinate(x: 2.2414358, y: 4.3184686, z: 0.0)
+Timestamp: 1749682003.983914
+Position: Coordinate(x: 2.2414358, y: 4.3184686, z: 0.0)
+Timestamp: 1749682003.984133
+Position: Coordinate(x: 2.2414358, y: 4.3184686, z: 0.0)
+Timestamp: 1749682003.984391
+Position: Coordinate(x: 1.9789292, y: 4.616707, z: 0.0)
+Timestamp: 1749682004.2395449
+Position: Coordinate(x: 1.9057751, y: 4.602806, z: 0.0)
+Timestamp: 1749682004.284524
+Position: Coordinate(x: 1.9057751, y: 4.602806, z: 0.0)
+Timestamp: 1749682004.284749
+Position: Coordinate(x: 1.9057751, y: 4.602806, z: 0.0)
+Timestamp: 1749682004.28495
+Position: Coordinate(x: 2.6007102, y: 3.8132772, z: 0.0)
+Timestamp: 1749682004.54516
+Position: Coordinate(x: 2.526765, y: 3.7992253, z: 0.0)
+Timestamp: 1749682004.5861812
+Position: Coordinate(x: 2.526765, y: 3.7992253, z: 0.0)
+Timestamp: 1749682004.586468
+Position: Coordinate(x: 2.526765, y: 3.7992253, z: 0.0)
+Timestamp: 1749682004.586674
+Position: Coordinate(x: 2.6415386, y: 3.6688294, z: 0.0)
+Timestamp: 1749682004.854913
+Position: Coordinate(x: 2.5847764, y: 3.6580427, z: 0.0)
+Timestamp: 1749682004.895153
+Position: Coordinate(x: 2.5847764, y: 3.6580427, z: 0.0)
+Timestamp: 1749682004.895371
+Position: Coordinate(x: 2.5847764, y: 3.6580427, z: 0.0)
+Timestamp: 1749682004.895568
+Position: Coordinate(x: 2.4880373, y: 3.63966, z: 0.0)
+Timestamp: 1749682005.195716
+Position: Coordinate(x: 2.4880373, y: 3.63966, z: 0.0)
+Timestamp: 1749682005.196027
+Position: Coordinate(x: 2.4880373, y: 3.63966, z: 0.0)
+Timestamp: 1749682005.196228
+Position: Coordinate(x: 2.441164, y: 3.6307528, z: 0.0)
+Timestamp: 1749682005.5027828
+Position: Coordinate(x: 2.441164, y: 3.6307528, z: 0.0)
+Timestamp: 1749682005.502897
+Position: Coordinate(x: 2.441164, y: 3.6307528, z: 0.0)
+Timestamp: 1749682005.502958
+Position: Coordinate(x: 2.404834, y: 3.623849, z: 0.0)
+Timestamp: 1749682005.80545
+Position: Coordinate(x: 2.404834, y: 3.623849, z: 0.0)
+Timestamp: 1749682005.80575
+Position: Coordinate(x: 2.404834, y: 3.623849, z: 0.0)
+Timestamp: 1749682005.805956
+Position: Coordinate(x: 3.0553226, y: 2.8848166, z: 0.0)
+Timestamp: 1749682005.8593621
+Position: Coordinate(x: 3.0656097, y: 2.8867714, z: 0.0)
+Timestamp: 1749682006.1145601
+Position: Coordinate(x: 3.0656097, y: 2.8867714, z: 0.0)
+Timestamp: 1749682006.114686
+Position: Coordinate(x: 3.0656097, y: 2.8867714, z: 0.0)
+Timestamp: 1749682006.114788
+Position: Coordinate(x: 3.4099798, y: 2.4955254, z: 0.0)
+Timestamp: 1749682006.218274
+Position: Coordinate(x: 3.4839308, y: 2.5095785, z: 0.0)
+Timestamp: 1749682006.4190478
+Position: Coordinate(x: 3.4839308, y: 2.5095785, z: 0.0)
+Timestamp: 1749682006.4192672
+Position: Coordinate(x: 3.4839308, y: 2.5095785, z: 0.0)
+Timestamp: 1749682006.419464
+Position: Coordinate(x: 3.6897283, y: 2.2757678, z: 0.0)
+Timestamp: 1749682006.523252
+Position: Coordinate(x: 3.7674212, y: 2.290532, z: 0.0)
+Timestamp: 1749682006.7294068
+Position: Coordinate(x: 3.7674212, y: 2.290532, z: 0.0)
+Timestamp: 1749682006.729631
+Position: Coordinate(x: 3.7674212, y: 2.290532, z: 0.0)
+Timestamp: 1749682006.729828
+Position: Coordinate(x: 4.000817, y: 2.0253673, z: 0.0)
+Timestamp: 1749682006.83526
+Position: Coordinate(x: 4.0814667, y: 2.0406928, z: 0.0)
+Timestamp: 1749682007.0483441
+Position: Coordinate(x: 4.0814667, y: 2.0406928, z: 0.0)
+Timestamp: 1749682007.048569
+Position: Coordinate(x: 4.0814667, y: 2.0406928, z: 0.0)
+Timestamp: 1749682007.04877
+Position: Coordinate(x: 4.326726, y: 1.762049, z: 0.0)
+Timestamp: 1749682007.1363711
+Position: Coordinate(x: 4.528342, y: 1.800361, z: 0.0)
+Timestamp: 1749682007.349719
+Position: Coordinate(x: 4.528342, y: 1.800361, z: 0.0)
+Timestamp: 1749682007.349942
+Position: Coordinate(x: 4.528342, y: 1.800361, z: 0.0)
+Timestamp: 1749682007.350147
+Position: Coordinate(x: 4.6223226, y: 1.6935877, z: 0.0)
+Timestamp: 1749682007.441554
+Position: Coordinate(x: 4.814324, y: 1.4754517, z: 0.0)
+Timestamp: 1749682007.752262
+Position: Coordinate(x: 4.992906, y: 1.2725612, z: 0.0)
+Timestamp: 1749682008.054416
+Position: Coordinate(x: 5.080516, y: 1.1730256, z: 0.0)
+Timestamp: 1749682008.363931
+Position: Coordinate(x: 5.080516, y: 1.1730258, z: 0.0)
+Timestamp: 1749682008.517511
+Position: Coordinate(x: 5.665385, y: 1.2841668, z: 0.0)
+Timestamp: 1749682008.517795
+Position: Coordinate(x: 5.665385, y: 1.2841668, z: 0.0)
+Timestamp: 1749682008.5180001
+Position: Coordinate(x: 5.7508974, y: 1.187014, z: 0.0)
+Timestamp: 1749682008.680372
+Position: Coordinate(x: 5.8520656, y: 1.0720754, z: 0.0)
+Timestamp: 1749682008.995379
+Position: Coordinate(x: 5.972131, y: 0.93566686, z: 0.0)
+Timestamp: 1749682009.296546
+Position: Coordinate(x: 6.5598707, y: 1.0473535, z: 0.0)
+Timestamp: 1749682009.308068
+Position: Coordinate(x: 6.5598707, y: 1.0473535, z: 0.0)
+Timestamp: 1749682009.308353
+Position: Coordinate(x: 6.5598707, y: 1.0473535, z: 0.0)
+Timestamp: 1749682009.308556
+Position: Coordinate(x: 6.6091475, y: 0.9913708, z: 0.0)
+Timestamp: 1749682009.60319
+Position: Coordinate(x: 6.9552197, y: 1.0571333, z: 2.4574742)
+Timestamp: 1749682009.6140308
+Position: Coordinate(x: 6.9552197, y: 1.0571333, z: 2.4574742)
+Timestamp: 1749682009.614256
+Position: Coordinate(x: 6.9552197, y: 1.0571333, z: 2.4574742)
+Timestamp: 1749682009.614509
+Position: Coordinate(x: 6.946704, y: 1.0668086, z: 2.50403)
+Timestamp: 1749682009.9039059
+Position: Coordinate(x: 6.946704, y: 1.0668077, z: 2.5040293)
+Timestamp: 1749682009.9143028
+Position: Coordinate(x: 7.245514, y: 1.1235914, z: 3.0636957)
+Timestamp: 1749682009.914585
+Position: Coordinate(x: 7.245514, y: 1.1235914, z: 3.0636957)
+Timestamp: 1749682009.914783
+Position: Coordinate(x: 7.245514, y: 6.8088164, z: 0.0)
+Timestamp: 1749682010.118628
+Position: Coordinate(x: 7.2455144, y: 1.8819305, z: 2.0543046)
+Timestamp: 1749682010.118922
+Position: Coordinate(x: 7.2455144, y: 1.8819305, z: 2.0543046)
+Timestamp: 1749682010.119135
+Position: Coordinate(x: 7.2455144, y: 1.8819305, z: 2.0543046)
+Timestamp: 1749682010.119324
+Position: Coordinate(x: 7.2640285, y: 1.8819306, z: 1.7780346)
+Timestamp: 1749682010.214598
+Position: Coordinate(x: 7.2640285, y: 1.8819305, z: 1.7780249)
+Timestamp: 1749682010.298094
+Position: Coordinate(x: 7.580873, y: 2.3021135, z: 0.0)
+Timestamp: 1749682010.298386
+Position: Coordinate(x: 7.580873, y: 2.3021135, z: 0.0)
+Timestamp: 1749682010.298586
+Position: Coordinate(x: 7.580874, y: 2.40992, z: 0.0)
+Timestamp: 1749682010.47669
+Position: Coordinate(x: 7.580874, y: 2.40992, z: 0.0)
+Timestamp: 1749682010.476965
+Position: Coordinate(x: 7.580874, y: 2.40992, z: 0.0)
+Timestamp: 1749682010.477162
+Position: Coordinate(x: 7.580874, y: 2.40992, z: 0.0)
+Timestamp: 1749682010.477354
+Position: Coordinate(x: 7.5879292, y: 2.40992, z: 0.0)
+Timestamp: 1749682010.519812
+Position: Coordinate(x: 7.95853, y: 2.90139, z: 0.0)
+Timestamp: 1749682010.6937342
+Position: Coordinate(x: 7.95853, y: 2.90139, z: 0.0)
+Timestamp: 1749682010.693959
+Position: Coordinate(x: 7.95853, y: 2.90139, z: 0.0)
+Timestamp: 1749682010.694226
+Position: Coordinate(x: 7.958531, y: 2.9105272, z: 0.0)
+Timestamp: 1749682010.7836962
+Position: Coordinate(x: 7.958531, y: 2.9105272, z: 0.0)
+Timestamp: 1749682010.78391
+Position: Coordinate(x: 7.958531, y: 2.9105272, z: 0.0)
+Timestamp: 1749682010.784162
+Position: Coordinate(x: 7.958531, y: 2.9105272, z: 0.0)
+Timestamp: 1749682010.784356
+Position: Coordinate(x: 7.9043646, y: 2.910528, z: 0.0)
+Timestamp: 1749682010.8365412
+Position: Coordinate(x: 7.599746, y: 2.5065598, z: 0.0)
+Timestamp: 1749682011.00323
+Position: Coordinate(x: 7.599746, y: 2.5065598, z: 0.0)
+Timestamp: 1749682011.0034409
+Position: Coordinate(x: 7.5997453, y: 2.6018794, z: 2.3528097)
+Timestamp: 1749682011.137895
+Position: Coordinate(x: 7.5997453, y: 2.6018784, z: 2.3528142)
+Timestamp: 1749682011.198399
+Position: Coordinate(x: 7.490546, y: 2.5811286, z: 2.1067014)
+Timestamp: 1749682011.1986752
+Position: Coordinate(x: 7.490546, y: 2.5811286, z: 2.1067014)
+Timestamp: 1749682011.19887
+Position: Coordinate(x: 7.490546, y: 2.5811286, z: 2.1067014)
+Timestamp: 1749682011.199057
+Position: Coordinate(x: 8.044883, y: 3.3162608, z: 0.0)
+Timestamp: 1749682011.2895908
+Position: Coordinate(x: 8.044883, y: 3.3162608, z: 0.0)
+Timestamp: 1749682011.289815
+Position: Coordinate(x: 8.044883, y: 3.3162608, z: 0.0)
+Timestamp: 1749682011.290015
+Position: Coordinate(x: 7.8036523, y: 3.3162613, z: 2.927744)
+Timestamp: 1749682011.304585
+Position: Coordinate(x: 7.8036523, y: 3.3162613, z: 2.927744)
+Timestamp: 1749682011.3048558
+Position: Coordinate(x: 7.9871674, y: 3.107766, z: 2.2574987)
+Timestamp: 1749682011.4482188
+Position: Coordinate(x: 7.789345, y: 3.070174, z: 1.8105049)
+Timestamp: 1749682011.50455
+Position: Coordinate(x: 7.789345, y: 3.070174, z: 1.8105049)
+Timestamp: 1749682011.504766
+Position: Coordinate(x: 7.789345, y: 3.070174, z: 1.8105049)
+Timestamp: 1749682011.5050201
+Position: Coordinate(x: 7.789345, y: 3.070174, z: 1.8105049)
+Timestamp: 1749682011.5052118
+Position: Coordinate(x: 8.090522, y: 3.4695783, z: 0.0)
+Timestamp: 1749682011.5954518
+Position: Coordinate(x: 8.090522, y: 3.4695783, z: 0.0)
+Timestamp: 1749682011.595684
+Position: Coordinate(x: 8.090522, y: 3.4695783, z: 0.0)
+Timestamp: 1749682011.595948
+Position: Coordinate(x: 7.9620667, y: 3.4695785, z: 2.2898436)
+Timestamp: 1749682011.618126
+Position: Coordinate(x: 7.9620667, y: 3.4695785, z: 2.2898436)
+Timestamp: 1749682011.618331
+Position: Coordinate(x: 7.973997, y: 3.456024, z: 2.2319255)
+Timestamp: 1749682011.75461
+Position: Coordinate(x: 8.022209, y: 3.4651842, z: 2.3002224)
+Timestamp: 1749682011.821275
+Position: Coordinate(x: 8.022209, y: 3.4651842, z: 2.3002224)
+Timestamp: 1749682011.821556
+Position: Coordinate(x: 8.022209, y: 3.4651842, z: 2.3002224)
+Timestamp: 1749682011.8217602
+Position: Coordinate(x: 8.022209, y: 3.4651842, z: 2.3002224)
+Timestamp: 1749682011.821953
+Position: Coordinate(x: 8.035608, y: 3.482955, z: 2.2560546)
+Timestamp: 1749682011.907631
+Position: Coordinate(x: 8.035608, y: 3.482955, z: 2.2560546)
+Timestamp: 1749682011.907854
+Position: Coordinate(x: 8.035608, y: 3.482955, z: 2.2560546)
+Timestamp: 1749682011.908129
+Position: Coordinate(x: 8.139052, y: 3.4829555, z: 0.0)
+Timestamp: 1749682011.9320412
+Position: Coordinate(x: 8.139052, y: 3.4829555, z: 0.0)
+Timestamp: 1749682011.932308
+Position: Coordinate(x: 8.023284, y: 3.6144822, z: 0.0)
+Timestamp: 1749682012.0711899
+Position: Coordinate(x: 8.150895, y: 3.6387303, z: 1.8972104)
+Timestamp: 1749682012.132107
+Position: Coordinate(x: 8.150895, y: 3.6387303, z: 1.8972104)
+Timestamp: 1749682012.132272
+Position: Coordinate(x: 8.150895, y: 3.6387303, z: 1.8972104)
+Timestamp: 1749682012.132415
+Position: Coordinate(x: 8.150895, y: 3.6387303, z: 1.8972104)
+Timestamp: 1749682012.132606
+Position: Coordinate(x: 8.282943, y: 3.813844, z: 0.0)
+Timestamp: 1749682012.248897
+Position: Coordinate(x: 8.282943, y: 3.813844, z: 0.0)
+Timestamp: 1749682012.249109
+Position: Coordinate(x: 8.282941, y: 4.034078, z: 2.3690333)
+Timestamp: 1749682012.384651
+Position: Coordinate(x: 8.011589, y: 3.982513, z: 2.0435867)
+Timestamp: 1749682012.4379191
+Position: Coordinate(x: 8.011589, y: 3.982513, z: 2.0435867)
+Timestamp: 1749682012.438132
+Position: Coordinate(x: 8.011589, y: 3.982513, z: 2.0435867)
+Timestamp: 1749682012.438328
+Position: Coordinate(x: 8.011589, y: 3.982513, z: 2.0435867)
+Timestamp: 1749682012.438518
+Position: Coordinate(x: 8.144879, y: 4.1592765, z: 0.0)
+Timestamp: 1749682012.55451
+Position: Coordinate(x: 8.144879, y: 4.1592765, z: 0.0)
+Timestamp: 1749682012.554785
+Position: Coordinate(x: 8.14488, y: 4.2931685, z: 1.9420736)
+Timestamp: 1749682012.695374
+Position: Coordinate(x: 8.029719, y: 4.2712836, z: 1.644366)
+Timestamp: 1749682012.754494
+Position: Coordinate(x: 8.029719, y: 4.2712836, z: 1.644366)
+Timestamp: 1749682012.754775
+Position: Coordinate(x: 8.029719, y: 4.2712836, z: 1.644366)
+Timestamp: 1749682012.754974
+Position: Coordinate(x: 8.029719, y: 4.2712836, z: 1.644366)
+Timestamp: 1749682012.755167
+Position: Coordinate(x: 8.163292, y: 4.448421, z: 0.0)
+Timestamp: 1749682012.865865
+Position: Coordinate(x: 8.163292, y: 4.448421, z: 0.0)
+Timestamp: 1749682012.866074
+Position: Coordinate(x: 7.890823, y: 4.396644, z: 0.0)
+Timestamp: 1749682013.0659652
+Position: Coordinate(x: 7.890823, y: 4.396644, z: 0.0)
+Timestamp: 1749682013.0662432
+Position: Coordinate(x: 7.890823, y: 4.396644, z: 0.0)
+Timestamp: 1749682013.066432
+Position: Coordinate(x: 7.890823, y: 4.396644, z: 0.0)
+Timestamp: 1749682013.066618
+Position: Coordinate(x: 7.8908224, y: 4.6432157, z: 0.0)
+Timestamp: 1749682013.071466
+Position: Coordinate(x: 7.8908224, y: 4.6432157, z: 0.0)
+Timestamp: 1749682013.071744
+Position: Coordinate(x: 7.8908224, y: 4.6432157, z: 0.0)
+Timestamp: 1749682013.071938
+Position: Coordinate(x: 7.9669566, y: 4.643215, z: 0.0)
+Timestamp: 1749682013.176326
+Position: Coordinate(x: 7.9669566, y: 4.643215, z: 0.0)
+Timestamp: 1749682013.176435
+Position: Coordinate(x: 7.7703238, y: 4.866614, z: 0.0)
+Timestamp: 1749682013.3712049
+Position: Coordinate(x: 7.7703238, y: 4.866614, z: 0.0)
+Timestamp: 1749682013.3713279
+Position: Coordinate(x: 7.7703238, y: 4.866614, z: 0.0)
+Timestamp: 1749682013.3714318
+Position: Coordinate(x: 7.7703238, y: 4.866614, z: 0.0)
+Timestamp: 1749682013.3715281
+Position: Coordinate(x: 7.8647685, y: 4.8666143, z: 0.0)
+Timestamp: 1749682013.479125
+Position: Coordinate(x: 7.8647685, y: 4.8666143, z: 0.0)
+Timestamp: 1749682013.479227
+Position: Coordinate(x: 7.8647685, y: 4.866614, z: 0.0)
+Timestamp: 1749682013.673449
+Position: Coordinate(x: 7.6847405, y: 5.0711474, z: 0.0)
+Timestamp: 1749682013.6737208
+Position: Coordinate(x: 7.6847405, y: 5.0711474, z: 0.0)
+Timestamp: 1749682013.673912
+Position: Coordinate(x: 7.6847405, y: 5.0711474, z: 0.0)
+Timestamp: 1749682013.674109
+Position: Coordinate(x: 7.7155023, y: 5.071147, z: 0.0)
+Timestamp: 1749682013.780632
+Position: Coordinate(x: 7.7155023, y: 5.071147, z: 0.0)
+Timestamp: 1749682013.780844
+Position: Coordinate(x: 7.5046883, y: 5.3106575, z: 0.0)
+Timestamp: 1749682013.988512
+Position: Coordinate(x: 7.5046883, y: 5.3106575, z: 0.0)
+Timestamp: 1749682013.988597
+Position: Coordinate(x: 7.5046883, y: 5.3106575, z: 0.0)
+Timestamp: 1749682013.9886708
+Position: Coordinate(x: 7.5046883, y: 5.3106575, z: 0.0)
+Timestamp: 1749682013.9887428
+Position: Coordinate(x: 7.5070233, y: 5.3106585, z: 0.0)
+Timestamp: 1749682014.087562
+Position: Coordinate(x: 7.5070233, y: 5.3106585, z: 0.0)
+Timestamp: 1749682014.087624
+Position: Coordinate(x: 7.5070243, y: 5.3106575, z: 0.0)
+Timestamp: 1749682014.2999768
+Position: Coordinate(x: 7.3134537, y: 5.5305767, z: 0.0)
+Timestamp: 1749682014.300072
+Position: Coordinate(x: 7.3134537, y: 5.5305767, z: 0.0)
+Timestamp: 1749682014.3001308
+Position: Coordinate(x: 7.3134537, y: 5.5305767, z: 0.0)
+Timestamp: 1749682014.300187
+Position: Coordinate(x: 7.307355, y: 5.530578, z: 0.0)
+Timestamp: 1749682014.395119
+Position: Coordinate(x: 7.307355, y: 5.530578, z: 0.0)
+Timestamp: 1749682014.395183
+Position: Coordinate(x: 7.0792537, y: 5.789727, z: 1.664686)
+Timestamp: 1749682014.60423
+Position: Coordinate(x: 7.0792537, y: 5.789727, z: 1.664686)
+Timestamp: 1749682014.60433
+Position: Coordinate(x: 7.0792537, y: 5.789727, z: 1.664686)
+Timestamp: 1749682014.604389
+Position: Coordinate(x: 7.0792537, y: 5.789727, z: 1.664686)
+Timestamp: 1749682014.604454
+Position: Coordinate(x: 7.056869, y: 5.7897267, z: 2.0395138)
+Timestamp: 1749682014.704297
+Position: Coordinate(x: 7.056869, y: 5.7897267, z: 2.0395138)
+Timestamp: 1749682014.70436
+Position: Coordinate(x: 6.8019876, y: 6.0793037, z: 2.1132846)
+Timestamp: 1749682014.921023
+Position: Coordinate(x: 6.8019876, y: 6.0793037, z: 2.1132846)
+Timestamp: 1749682014.9210958
+Position: Coordinate(x: 6.8019876, y: 6.0793037, z: 2.1132846)
+Timestamp: 1749682014.921157
+Position: Coordinate(x: 6.8019876, y: 6.0793037, z: 2.1132846)
+Timestamp: 1749682014.921216
+Position: Coordinate(x: 6.777996, y: 6.0793033, z: 2.320325)
+Timestamp: 1749682015.0214438
+Position: Coordinate(x: 6.777996, y: 6.0793033, z: 2.320325)
+Timestamp: 1749682015.0215092
+Position: Coordinate(x: 6.5774035, y: 6.3072014, z: 2.235496)
+Timestamp: 1749682015.233644
+Position: Coordinate(x: 6.5774035, y: 6.3072014, z: 2.235496)
+Timestamp: 1749682015.233725
+Position: Coordinate(x: 6.5774035, y: 6.3072014, z: 2.235496)
+Timestamp: 1749682015.233784
+Position: Coordinate(x: 6.5774035, y: 6.3072014, z: 2.235496)
+Timestamp: 1749682015.233841
+Position: Coordinate(x: 6.540509, y: 6.307201, z: 2.4943283)
+Timestamp: 1749682015.328804
+Position: Coordinate(x: 6.540509, y: 6.307201, z: 2.4943283)
+Timestamp: 1749682015.328871
+Position: Coordinate(x: 6.54051, y: 6.3072014, z: 2.4943244)
+Timestamp: 1749682015.5417008
+Position: Coordinate(x: 6.324543, y: 6.5525656, z: 2.2994242)
+Timestamp: 1749682015.541798
+Position: Coordinate(x: 6.324543, y: 6.5525656, z: 2.2994242)
+Timestamp: 1749682015.541856
+Position: Coordinate(x: 6.324543, y: 6.5525656, z: 2.2994242)
+Timestamp: 1749682015.541912
+Position: Coordinate(x: 6.2742343, y: 6.552566, z: 2.6088643)
+Timestamp: 1749682015.645138
+Position: Coordinate(x: 6.2742343, y: 6.552566, z: 2.6088643)
+Timestamp: 1749682015.645201
+Position: Coordinate(x: 6.2742343, y: 6.5525656, z: 2.6088629)
+Timestamp: 1749682015.850477
+Position: Coordinate(x: 6.146744, y: 6.69741, z: 2.4566941)
+Timestamp: 1749682015.850545
+Position: Coordinate(x: 6.146744, y: 6.69741, z: 2.4566941)
+Timestamp: 1749682015.850603
+Position: Coordinate(x: 6.146744, y: 6.69741, z: 2.4566941)
+Timestamp: 1749682015.8506851
+Position: Coordinate(x: 6.0505657, y: 6.6974087, z: 2.9223886)
+Timestamp: 1749682015.9506068
+Position: Coordinate(x: 6.0505657, y: 6.6974087, z: 2.9223886)
+Timestamp: 1749682015.950671
+Position: Coordinate(x: 6.050565, y: 5.634698, z: 0.0)
+Timestamp: 1749682016.03939
+Position: Coordinate(x: 6.050565, y: 5.634698, z: 0.0)
+Timestamp: 1749682016.039459
+Position: Coordinate(x: 6.050565, y: 5.634698, z: 0.0)
+Timestamp: 1749682016.039544
+Position: Coordinate(x: 5.8210464, y: 5.8954587, z: 0.0)
+Timestamp: 1749682016.1554232
+Position: Coordinate(x: 5.8210464, y: 5.8954587, z: 0.0)
+Timestamp: 1749682016.155487
+Position: Coordinate(x: 5.8210464, y: 5.8954587, z: 0.0)
+Timestamp: 1749682016.1555429
+Position: Coordinate(x: 5.8210464, y: 5.8954587, z: 0.0)
+Timestamp: 1749682016.1555982
+Position: Coordinate(x: 5.711425, y: 5.8954597, z: 2.167838)
+Timestamp: 1749682016.253221
+Position: Coordinate(x: 5.711425, y: 5.8954597, z: 2.167838)
+Timestamp: 1749682016.253289
+Position: Coordinate(x: 5.7114253, y: 5.3161445, z: 0.0)
+Timestamp: 1749682016.4347382
+Position: Coordinate(x: 5.7114253, y: 5.3161445, z: 0.0)
+Timestamp: 1749682016.434808
+Position: Coordinate(x: 5.7114253, y: 5.3161445, z: 0.0)
+Timestamp: 1749682016.434865
+Position: Coordinate(x: 5.507193, y: 5.5481763, z: 0.0)
+Timestamp: 1749682016.467521
+Position: Coordinate(x: 5.507193, y: 5.5481763, z: 0.0)
+Timestamp: 1749682016.467612
+Position: Coordinate(x: 5.507193, y: 5.5481763, z: 0.0)
+Timestamp: 1749682016.467668
+Position: Coordinate(x: 5.507193, y: 5.5481763, z: 0.0)
+Timestamp: 1749682016.467723
+Position: Coordinate(x: 5.402156, y: 5.548177, z: 0.0)
+Timestamp: 1749682016.564446
+Position: Coordinate(x: 5.402156, y: 5.548177, z: 0.0)
+Timestamp: 1749682016.564508
+Position: Coordinate(x: 5.4021564, y: 5.259539, z: 0.0)
+Timestamp: 1749682016.739341
+Position: Coordinate(x: 5.4021564, y: 5.259539, z: 0.0)
+Timestamp: 1749682016.739406
+Position: Coordinate(x: 5.4021564, y: 5.259539, z: 0.0)
+Timestamp: 1749682016.739462
+Position: Coordinate(x: 5.2916813, y: 5.385052, z: 0.0)
+Timestamp: 1749682016.772636
+Position: Coordinate(x: 5.2916813, y: 5.385052, z: 0.0)
+Timestamp: 1749682016.772727
+Position: Coordinate(x: 5.2916813, y: 5.385052, z: 0.0)
+Timestamp: 1749682016.772783
+Position: Coordinate(x: 5.2916813, y: 5.385052, z: 0.0)
+Timestamp: 1749682016.772843
+Position: Coordinate(x: 5.154831, y: 5.385052, z: 0.0)
+Timestamp: 1749682016.9948049
+Position: Coordinate(x: 5.154831, y: 5.385052, z: 0.0)
+Timestamp: 1749682016.994896
+Position: Coordinate(x: 5.0324454, y: 5.5240965, z: 0.0)
+Timestamp: 1749682017.08875
+Position: Coordinate(x: 5.0324454, y: 5.5240965, z: 0.0)
+Timestamp: 1749682017.0888171
+Position: Coordinate(x: 5.0324454, y: 5.5240965, z: 0.0)
+Timestamp: 1749682017.0888739
+Position: Coordinate(x: 5.0324454, y: 5.5240965, z: 0.0)
+Timestamp: 1749682017.0889301
+Position: Coordinate(x: 5.0324445, y: 5.167198, z: 0.0)
+Timestamp: 1749682017.2274652
+Position: Coordinate(x: 5.0324445, y: 5.167198, z: 0.0)
+Timestamp: 1749682017.2275372
+Position: Coordinate(x: 5.0324445, y: 5.167198, z: 0.0)
+Timestamp: 1749682017.227596
+Position: Coordinate(x: 4.955893, y: 5.167199, z: 0.0)
+Timestamp: 1749682017.301324
+Position: Coordinate(x: 4.955893, y: 5.167199, z: 0.0)
+Timestamp: 1749682017.3013868
+Position: Coordinate(x: 4.839941, y: 5.298935, z: 0.0)
+Timestamp: 1749682017.405414
+Position: Coordinate(x: 4.839941, y: 5.298935, z: 0.0)
+Timestamp: 1749682017.405479
+Position: Coordinate(x: 4.839941, y: 5.298935, z: 0.0)
+Timestamp: 1749682017.405534
+Position: Coordinate(x: 4.839941, y: 5.298935, z: 0.0)
+Timestamp: 1749682017.4055882
+Position: Coordinate(x: 4.8399396, y: 5.150182, z: 0.0)
+Timestamp: 1749682017.53409
+Position: Coordinate(x: 4.8399396, y: 5.150182, z: 0.0)
+Timestamp: 1749682017.534157
+Position: Coordinate(x: 4.8399396, y: 5.150182, z: 0.0)
+Timestamp: 1749682017.534214
+Position: Coordinate(x: 4.7307763, y: 5.1501827, z: 0.0)
+Timestamp: 1749682017.605362
+Position: Coordinate(x: 4.7307763, y: 5.1501827, z: 0.0)
+Timestamp: 1749682017.605427
+Position: Coordinate(x: 4.596757, y: 5.3024454, z: 0.0)
+Timestamp: 1749682017.707391
+Position: Coordinate(x: 4.596757, y: 5.3024454, z: 0.0)
+Timestamp: 1749682017.707457
+Position: Coordinate(x: 4.596757, y: 5.3024454, z: 0.0)
+Timestamp: 1749682017.707512
+Position: Coordinate(x: 4.596757, y: 5.3024454, z: 0.0)
+Timestamp: 1749682017.707567
+Position: Coordinate(x: 4.596757, y: 4.615987, z: 0.0)
+Timestamp: 1749682017.737413
+Position: Coordinate(x: 4.946798, y: 5.0801926, z: 0.0)
+Timestamp: 1749682017.845099
+Position: Coordinate(x: 4.946798, y: 5.0801926, z: 0.0)
+Timestamp: 1749682017.845196
+Position: Coordinate(x: 4.946798, y: 5.0801926, z: 0.0)
+Timestamp: 1749682017.845257
+Position: Coordinate(x: 4.9467983, y: 4.529539, z: 0.0)
+Timestamp: 1749682017.9168649
+Position: Coordinate(x: 4.9467983, y: 4.529539, z: 0.0)
+Timestamp: 1749682017.91693
+Position: Coordinate(x: 4.3674927, y: 5.187699, z: 0.0)
+Timestamp: 1749682018.0150561
+Position: Coordinate(x: 4.3674927, y: 5.187699, z: 0.0)
+Timestamp: 1749682018.015122
+Position: Coordinate(x: 4.3674927, y: 5.187699, z: 0.0)
+Timestamp: 1749682018.015205
+Position: Coordinate(x: 4.3674927, y: 5.187699, z: 0.0)
+Timestamp: 1749682018.01526
+Position: Coordinate(x: 4.3674927, y: 5.133063, z: 0.0)
+Timestamp: 1749682018.043738
+Position: Coordinate(x: 4.255767, y: 4.984898, z: 0.0)
+Timestamp: 1749682018.151727
+Position: Coordinate(x: 4.255767, y: 4.984898, z: 0.0)
+Timestamp: 1749682018.1517959
+Position: Coordinate(x: 4.255767, y: 4.984898, z: 0.0)
+Timestamp: 1749682018.1518822
+Position: Coordinate(x: 4.255767, y: 4.962564, z: 0.0)
+Timestamp: 1749682018.222745
+Position: Coordinate(x: 4.255767, y: 4.962564, z: 0.0)
+Timestamp: 1749682018.222817
+Position: Coordinate(x: 4.236109, y: 4.9848976, z: 0.0)
+Timestamp: 1749682018.322931
+Position: Coordinate(x: 4.1286497, y: 5.106984, z: 0.0)
+Timestamp: 1749682018.32304
+Position: Coordinate(x: 4.1286497, y: 5.106984, z: 0.0)
+Timestamp: 1749682018.3231
+Position: Coordinate(x: 4.1286497, y: 5.106984, z: 0.0)
+Timestamp: 1749682018.323155
+Position: Coordinate(x: 4.1286497, y: 5.013868, z: 0.0)
+Timestamp: 1749682018.451891
+Position: Coordinate(x: 4.1286497, y: 5.013868, z: 0.0)
+Timestamp: 1749682018.45196
+Position: Coordinate(x: 4.1286497, y: 5.013868, z: 0.0)
+Timestamp: 1749682018.452019
+Position: Coordinate(x: 3.9906754, y: 5.0138683, z: 0.0)
+Timestamp: 1749682018.4568539
+Position: Coordinate(x: 3.990675, y: 5.1052613, z: 0.0)
+Timestamp: 1749682018.5352058
+Position: Coordinate(x: 3.990675, y: 5.1052613, z: 0.0)
+Timestamp: 1749682018.535297
+Position: Coordinate(x: 4.002356, y: 5.1074805, z: 0.0)
+Timestamp: 1749682018.6353478
+Position: Coordinate(x: 4.002356, y: 5.1074805, z: 0.0)
+Timestamp: 1749682018.635416
+Position: Coordinate(x: 4.002356, y: 5.1074805, z: 0.0)
+Timestamp: 1749682018.635474
+Position: Coordinate(x: 4.002356, y: 5.1074805, z: 0.0)
+Timestamp: 1749682018.635534
+Position: Coordinate(x: 3.8569021, y: 4.9145875, z: 0.0)
+Timestamp: 1749682018.845159
+Position: Coordinate(x: 3.8569021, y: 4.9145875, z: 0.0)
+Timestamp: 1749682018.8452559
+Position: Coordinate(x: 3.8569016, y: 4.914587, z: 0.0)
+Timestamp: 1749682018.945071
+Position: Coordinate(x: 3.789535, y: 4.901786, z: 0.0)
+Timestamp: 1749682018.945173
+Position: Coordinate(x: 3.789535, y: 4.901786, z: 0.0)
+Timestamp: 1749682018.945232
+Position: Coordinate(x: 3.789535, y: 4.901786, z: 0.0)
+Timestamp: 1749682018.94529
+Position: Coordinate(x: 3.6454394, y: 4.710694, z: 0.0)
+Timestamp: 1749682019.146616
+Position: Coordinate(x: 3.6454394, y: 4.710694, z: 0.0)
+Timestamp: 1749682019.146686
+Position: Coordinate(x: 3.6454391, y: 4.872061, z: 0.0)
+Timestamp: 1749682019.2070599
+Position: Coordinate(x: 3.6454391, y: 4.872061, z: 0.0)
+Timestamp: 1749682019.207128
+Position: Coordinate(x: 3.6454391, y: 4.872061, z: 0.0)
+Timestamp: 1749682019.207186
+Position: Coordinate(x: 3.6454394, y: 4.872061, z: 0.0)
+Timestamp: 1749682019.2962961
+Position: Coordinate(x: 3.541398, y: 4.990264, z: 0.0)
+Timestamp: 1749682019.2965221
+Position: Coordinate(x: 3.541398, y: 4.990264, z: 0.0)
+Timestamp: 1749682019.296677
+Position: Coordinate(x: 3.541398, y: 4.990264, z: 0.0)
+Timestamp: 1749682019.296756
+Position: Coordinate(x: 3.3920832, y: 4.990264, z: 0.0)
+Timestamp: 1749682019.456685
+Position: Coordinate(x: 3.3920832, y: 4.990264, z: 0.0)
+Timestamp: 1749682019.4567509
+Position: Coordinate(x: 3.3920832, y: 4.9902644, z: 0.0)
+Timestamp: 1749682019.512058
+Position: Coordinate(x: 3.3920827, y: 4.8538976, z: 0.0)
+Timestamp: 1749682019.5121489
+Position: Coordinate(x: 3.3920827, y: 4.8538976, z: 0.0)
+Timestamp: 1749682019.5122108
+Position: Coordinate(x: 3.3920832, y: 4.8538976, z: 0.0)
+Timestamp: 1749682019.60245
+Position: Coordinate(x: 3.3182847, y: 4.9377413, z: 0.0)
+Timestamp: 1749682019.602535
+Position: Coordinate(x: 3.3182847, y: 4.9377413, z: 0.0)
+Timestamp: 1749682019.602592
+Position: Coordinate(x: 3.3182847, y: 4.9377413, z: 0.0)
+Timestamp: 1749682019.6026459
+Position: Coordinate(x: 3.1888459, y: 4.937741, z: 0.0)
+Timestamp: 1749682019.764936
+Position: Coordinate(x: 3.1888459, y: 4.937741, z: 0.0)
+Timestamp: 1749682019.765156
+Position: Coordinate(x: 3.1888463, y: 4.937741, z: 0.0)
+Timestamp: 1749682019.824946
+Position: Coordinate(x: 3.1888454, y: 4.886284, z: 0.0)
+Timestamp: 1749682019.825222
+Position: Coordinate(x: 3.1888454, y: 4.886284, z: 0.0)
+Timestamp: 1749682019.825418
+Position: Coordinate(x: 3.1313956, y: 4.951554, z: 0.0)
+Timestamp: 1749682019.9116511
+Position: Coordinate(x: 3.1313956, y: 4.951554, z: 0.0)
+Timestamp: 1749682019.911864
+Position: Coordinate(x: 3.1313956, y: 4.951554, z: 0.0)
+Timestamp: 1749682019.9120588
+Position: Coordinate(x: 3.1313956, y: 4.951554, z: 0.0)
+Timestamp: 1749682019.912241
+Position: Coordinate(x: 3.06016, y: 4.9515533, z: 0.0)
+Timestamp: 1749682020.074367
+Position: Coordinate(x: 3.06016, y: 4.9515533, z: 0.0)
+Timestamp: 1749682020.074668
+Position: Coordinate(x: 2.9773438, y: 5.045643, z: 0.0)
+Timestamp: 1749682020.2190619
+Position: Coordinate(x: 2.9773438, y: 5.045643, z: 0.0)
+Timestamp: 1749682020.219275
+Position: Coordinate(x: 2.9773438, y: 5.045643, z: 0.0)
+Timestamp: 1749682020.219544
+Position: Coordinate(x: 2.9773438, y: 5.045643, z: 0.0)
+Timestamp: 1749682020.219734
+Position: Coordinate(x: 2.8078034, y: 5.0456433, z: 0.0)
+Timestamp: 1749682020.376957
+Position: Coordinate(x: 2.8078034, y: 5.0456433, z: 0.0)
+Timestamp: 1749682020.377171
+Position: Coordinate(x: 2.8078034, y: 5.045643, z: 0.0)
+Timestamp: 1749682020.524572
+Position: Coordinate(x: 2.7698133, y: 5.0888047, z: 0.0)
+Timestamp: 1749682020.524852
+Position: Coordinate(x: 2.7698133, y: 5.0888047, z: 0.0)
+Timestamp: 1749682020.525051
+Position: Coordinate(x: 2.7698133, y: 5.0888047, z: 0.0)
+Timestamp: 1749682020.52524
+Position: Coordinate(x: 2.556987, y: 5.0888047, z: 1.9057182)
+Timestamp: 1749682020.684777
+Position: Coordinate(x: 2.556987, y: 5.0888047, z: 1.9057182)
+Timestamp: 1749682020.685055
+Position: Coordinate(x: 2.5293975, y: 5.12015, z: 1.6459793)
+Timestamp: 1749682020.825356
+Position: Coordinate(x: 2.5293975, y: 5.12015, z: 1.6459793)
+Timestamp: 1749682020.825633
+Position: Coordinate(x: 2.5293975, y: 5.12015, z: 1.6459793)
+Timestamp: 1749682020.825829
+Position: Coordinate(x: 2.5293975, y: 5.12015, z: 1.6459793)
+Timestamp: 1749682020.826017
+Position: Coordinate(x: 2.5487053, y: 5.098213, z: 1.8456407)
+Timestamp: 1749682021.135967
+Position: Coordinate(x: 2.5487053, y: 5.098213, z: 1.8456407)
+Timestamp: 1749682021.136249
+Position: Coordinate(x: 2.5487053, y: 5.098213, z: 1.8456407)
+Timestamp: 1749682021.136442
+Position: Coordinate(x: 2.5487053, y: 5.098213, z: 1.8456407)
+Timestamp: 1749682021.136627
+Position: Coordinate(x: 2.572541, y: 5.071133, z: 2.0010235)
+Timestamp: 1749682021.44304
+Position: Coordinate(x: 2.572541, y: 5.071133, z: 2.0010235)
+Timestamp: 1749682021.443349
+Position: Coordinate(x: 2.572541, y: 5.071133, z: 2.0010235)
+Timestamp: 1749682021.4435492
+Position: Coordinate(x: 2.572541, y: 5.071133, z: 2.0010235)
+Timestamp: 1749682021.4437408
+Position: Coordinate(x: 2.5725417, y: 4.6438193, z: 0.0)
+Timestamp: 1749682021.699528
+Position: Coordinate(x: 2.6313155, y: 4.654987, z: 0.0)
+Timestamp: 1749682021.759588
+Position: Coordinate(x: 2.6313155, y: 4.654987, z: 0.0)
+Timestamp: 1749682021.759799
+Position: Coordinate(x: 2.6313155, y: 4.654987, z: 0.0)
+Timestamp: 1749682021.759999
+Position: Coordinate(x: 2.6313155, y: 4.654987, z: 0.0)
+Timestamp: 1749682021.760192
+Position: Coordinate(x: 2.2356987, y: 4.130342, z: 0.0)
+Timestamp: 1749682021.981178
+Position: Coordinate(x: 2.2356987, y: 4.130342, z: 0.0)
+Timestamp: 1749682021.9814072
+Position: Coordinate(x: 2.2356987, y: 4.130342, z: 0.0)
+Timestamp: 1749682021.981673
+Position: Coordinate(x: 2.235699, y: 4.122044, z: 0.0)
+Timestamp: 1749682022.075392
+Position: Coordinate(x: 2.235699, y: 4.122044, z: 0.0)
+Timestamp: 1749682022.075694
+Position: Coordinate(x: 2.235699, y: 4.122044, z: 0.0)
+Timestamp: 1749682022.07589
+Position: Coordinate(x: 2.235699, y: 4.122044, z: 0.0)
+Timestamp: 1749682022.076075
+Position: Coordinate(x: 1.964211, y: 3.7620118, z: 0.0)
+Timestamp: 1749682022.376247
+Position: Coordinate(x: 1.964211, y: 3.7620118, z: 0.0)
+Timestamp: 1749682022.37658
+Position: Coordinate(x: 1.964211, y: 3.7620118, z: 0.0)
+Timestamp: 1749682022.3767982
+Position: Coordinate(x: 1.964211, y: 3.630582, z: 0.0)
+Timestamp: 1749682022.377079
+Position: Coordinate(x: 1.964211, y: 3.630582, z: 0.0)
+Timestamp: 1749682022.3772721
+Position: Coordinate(x: 1.964211, y: 3.630582, z: 0.0)
+Timestamp: 1749682022.377459
+Position: Coordinate(x: 1.964211, y: 3.630582, z: 0.0)
+Timestamp: 1749682022.377643
+Position: Coordinate(x: 1.964211, y: 3.630582, z: 0.0)
+Timestamp: 1749682022.67837
+Position: Coordinate(x: 1.8397623, y: 3.4655454, z: 0.0)
+Timestamp: 1749682022.678617
+Position: Coordinate(x: 1.8397623, y: 3.4655454, z: 0.0)
+Timestamp: 1749682022.678893
+Position: Coordinate(x: 1.7003741, y: 3.2806962, z: 0.0)
+Timestamp: 1749682022.979488
+Position: Coordinate(x: 1.7003741, y: 3.2806962, z: 0.0)
+Timestamp: 1749682022.979714
+Position: Coordinate(x: 1.7003741, y: 3.2806962, z: 0.0)
+Timestamp: 1749682022.979918
+Position: Coordinate(x: 1.62176, y: 3.1764424, z: 0.0)
+Timestamp: 1749682023.283669
+Position: Coordinate(x: 1.62176, y: 3.1764424, z: 0.0)
+Timestamp: 1749682023.2839599
+Position: Coordinate(x: 1.62176, y: 3.1764424, z: 0.0)
+Timestamp: 1749682023.2841702
+Position: Coordinate(x: 1.5360953, y: 3.0628386, z: 0.0)
+Timestamp: 1749682023.594347
+Position: Coordinate(x: 1.5360953, y: 3.0628386, z: 0.0)
+Timestamp: 1749682023.594599
+Position: Coordinate(x: 1.5360953, y: 3.0628386, z: 0.0)
+Timestamp: 1749682023.594877
+Position: Coordinate(x: 1.48842, y: 2.9996145, z: 0.0)
+Timestamp: 1749682023.9028811
+Position: Coordinate(x: 1.48842, y: 2.9996145, z: 0.0)
+Timestamp: 1749682023.902952
+Position: Coordinate(x: 1.48842, y: 2.9996145, z: 0.0)
+Timestamp: 1749682023.9030108
+Position: Coordinate(x: 1.4386095, y: 2.9335582, z: 0.0)
+Timestamp: 1749682024.20463
+Position: Coordinate(x: 1.4386095, y: 2.9335582, z: 0.0)
+Timestamp: 1749682024.204876
+Position: Coordinate(x: 1.4386095, y: 2.9335582, z: 0.0)
+Timestamp: 1749682024.2050881
+Position: Coordinate(x: 1.4128526, y: 2.8994007, z: 0.0)
+Timestamp: 1749682024.511189
+Position: Coordinate(x: 1.4128526, y: 2.8994007, z: 0.0)
+Timestamp: 1749682024.511507
+Position: Coordinate(x: 1.4128526, y: 2.8994007, z: 0.0)
+Timestamp: 1749682024.511716
+Position: Coordinate(x: 1.3805293, y: 2.856535, z: 0.0)
+Timestamp: 1749682024.8273292
+Position: Coordinate(x: 1.3805293, y: 2.856535, z: 0.0)
+Timestamp: 1749682024.8275518
+Position: Coordinate(x: 1.3805293, y: 2.856535, z: 0.0)
+Timestamp: 1749682024.827753
+Position: Coordinate(x: 1.3805293, y: 2.856535, z: 0.0)
+Timestamp: 1749682025.1381059
+Position: Coordinate(x: 1.3414118, y: 2.8046598, z: 0.0)
+Timestamp: 1749682025.1383982
+Position: Coordinate(x: 1.3414118, y: 2.8046598, z: 0.0)
+Timestamp: 1749682025.1385999
+Position: Coordinate(x: 1.3111936, y: 2.7645864, z: 0.0)
+Timestamp: 1749682025.457193
+Position: Coordinate(x: 1.3111936, y: 2.7645864, z: 0.0)
+Timestamp: 1749682025.457417
+Position: Coordinate(x: 1.3111936, y: 2.7645864, z: 0.0)
+Timestamp: 1749682025.457617
+Position: Coordinate(x: 1.2970878, y: 2.74588, z: 0.0)
+Timestamp: 1749682025.763696
+Position: Coordinate(x: 1.2970878, y: 2.74588, z: 0.0)
+Timestamp: 1749682025.763984
+Position: Coordinate(x: 1.2970878, y: 2.74588, z: 0.0)
+Timestamp: 1749682025.764189
+Position: Coordinate(x: 1.2719631, y: 2.712561, z: 0.0)
+Timestamp: 1749682026.07199
+Position: Coordinate(x: 1.2719631, y: 2.712561, z: 0.0)
+Timestamp: 1749682026.072281
+Position: Coordinate(x: 1.2719631, y: 2.712561, z: 0.0)
+Timestamp: 1749682026.072478
+Position: Coordinate(x: 1.253739, y: 2.688393, z: 0.0)
+Timestamp: 1749682026.3855171
+Position: Coordinate(x: 1.253739, y: 2.688393, z: 0.0)
+Timestamp: 1749682026.385826
+Position: Coordinate(x: 1.253739, y: 2.688393, z: 0.0)
+Timestamp: 1749682026.386036
+Position: Coordinate(x: 1.2470757, y: 2.6795566, z: 0.0)
+Timestamp: 1749682026.694509
+Position: Coordinate(x: 1.2470757, y: 2.6795566, z: 0.0)
+Timestamp: 1749682026.694732
+Position: Coordinate(x: 1.2470757, y: 2.6795566, z: 0.0)
+Timestamp: 1749682026.694998
+Position: Coordinate(x: 1.2432796, y: 2.6745224, z: 0.0)
+Timestamp: 1749682026.9982839
+Position: Coordinate(x: 1.2432796, y: 2.6745224, z: 0.0)
+Timestamp: 1749682026.9985108
+Position: Coordinate(x: 1.2432796, y: 2.6745224, z: 0.0)
+Timestamp: 1749682026.998713
+Position: Coordinate(x: 1.2432796, y: 2.6745224, z: 0.0)
+Timestamp: 1749682027.306275
+Position: Coordinate(x: 1.2432796, y: 2.6745224, z: 0.0)
+Timestamp: 1749682027.306769
+Position: Coordinate(x: 1.2416292, y: 2.6723337, z: 0.0)
+Timestamp: 1749682027.30703
+Position: Coordinate(x: 1.2412149, y: 2.6717842, z: 0.0)
+Timestamp: 1749682027.622828
+Position: Coordinate(x: 1.2412149, y: 2.6717842, z: 0.0)
+Timestamp: 1749682027.623136
+Position: Coordinate(x: 1.2412149, y: 2.6717842, z: 0.0)
+Timestamp: 1749682027.623351
+Position: Coordinate(x: 1.2409772, y: 2.6714692, z: 0.0)
+Timestamp: 1749682027.935443
+Position: Coordinate(x: 1.2409772, y: 2.6714692, z: 0.0)
+Timestamp: 1749682027.935666
+Position: Coordinate(x: 1.2409772, y: 2.6714692, z: 0.0)
+Timestamp: 1749682027.935872
+Position: Coordinate(x: -0.12432174, y: 2.67147, z: 0.0)
+Timestamp: 1749682028.0131478
+Position: Coordinate(x: -0.12432174, y: 2.67147, z: 0.0)
+Timestamp: 1749682028.0134258
+Position: Coordinate(x: -0.12432122, y: 2.671644, z: 0.0)
+Timestamp: 1749682028.239748
+Position: Coordinate(x: -0.12432122, y: 2.671644, z: 0.0)
+Timestamp: 1749682028.239969
+Position: Coordinate(x: -0.12432122, y: 2.671644, z: 0.0)
+Timestamp: 1749682028.240219
+Position: Coordinate(x: -0.12432073, y: 2.6712856, z: 0.0)
+Timestamp: 1749682028.5446758
+Position: Coordinate(x: -0.12432073, y: 2.6712856, z: 0.0)
+Timestamp: 1749682028.544914
+Position: Coordinate(x: -0.12432073, y: 2.6712856, z: 0.0)
+Timestamp: 1749682028.5451121
+Position: Coordinate(x: -1.1110197, y: 2.671287, z: 0.0)
+Timestamp: 1749682028.821303
+Position: Coordinate(x: -1.1110197, y: 2.671287, z: 0.0)
+Timestamp: 1749682028.821569
+Position: Coordinate(x: -1.1110188, y: 2.6743455, z: 0.0)
+Timestamp: 1749682028.909713
+Position: Coordinate(x: -1.1110188, y: 2.6743455, z: 0.0)
+Timestamp: 1749682028.9099932
+Position: Coordinate(x: -1.1110188, y: 2.6743455, z: 0.0)
+Timestamp: 1749682028.9101892
+Position: Coordinate(x: -1.1110189, y: 2.679311, z: 0.0)
+Timestamp: 1749682029.216358
+Position: Coordinate(x: -1.1110189, y: 2.679311, z: 0.0)
+Timestamp: 1749682029.216577
+Position: Coordinate(x: -1.1110189, y: 2.679311, z: 0.0)
+Timestamp: 1749682029.2167711
+Position: Coordinate(x: -0.9527247, y: 2.6793113, z: 0.0)
+Timestamp: 1749682029.469191
+Position: Coordinate(x: -0.9527247, y: 2.6793113, z: 0.0)
+Timestamp: 1749682029.4692612
+Position: Coordinate(x: -0.9527243, y: 2.696622, z: 0.0)
+Timestamp: 1749682029.5172071
+Position: Coordinate(x: -0.9527243, y: 2.696622, z: 0.0)
+Timestamp: 1749682029.5172791
+Position: Coordinate(x: -0.9527243, y: 2.696622, z: 0.0)
+Timestamp: 1749682029.5173368
+Position: Coordinate(x: -0.83024526, y: 2.6966224, z: 0.0)
+Timestamp: 1749682029.7779799
+Position: Coordinate(x: -0.83024526, y: 2.6966224, z: 0.0)
+Timestamp: 1749682029.778189
+Position: Coordinate(x: -0.830245, y: 2.7102783, z: 0.0)
+Timestamp: 1749682029.823718
+Position: Coordinate(x: -0.830245, y: 2.7102783, z: 0.0)
+Timestamp: 1749682029.823834
+Position: Coordinate(x: -0.830245, y: 2.7102783, z: 0.0)
+Timestamp: 1749682029.8239331
+Position: Coordinate(x: -0.70175916, y: 2.710279, z: 0.0)
+Timestamp: 1749682030.080239
+Position: Coordinate(x: -0.70175916, y: 2.710279, z: 0.0)
+Timestamp: 1749682030.0803828
+Position: Coordinate(x: -0.7017584, y: 2.7276664, z: 0.0)
+Timestamp: 1749682030.123945
+Position: Coordinate(x: -0.7017584, y: 2.7276664, z: 0.0)
+Timestamp: 1749682030.1241078
+Position: Coordinate(x: -0.7017584, y: 2.7276664, z: 0.0)
+Timestamp: 1749682030.124298
+Position: Coordinate(x: -0.646023, y: 2.7276669, z: 0.0)
+Timestamp: 1749682030.387331
+Position: Coordinate(x: -0.646023, y: 2.7276669, z: 0.0)
+Timestamp: 1749682030.387531
+Position: Coordinate(x: -0.6460224, y: 2.731848, z: 0.0)
+Timestamp: 1749682030.4303799
+Position: Coordinate(x: -0.6460224, y: 2.731848, z: 0.0)
+Timestamp: 1749682030.4305968
+Position: Coordinate(x: -0.6460224, y: 2.731848, z: 0.0)
+Timestamp: 1749682030.4308538
+Position: Coordinate(x: 1.268015, y: 0.557274, z: 0.0)
+Timestamp: 1749682030.5194201
+Position: Coordinate(x: 1.268015, y: 0.57370275, z: 0.0)
+Timestamp: 1749682030.693019
+Position: Coordinate(x: 1.268015, y: 0.57370275, z: 0.0)
+Timestamp: 1749682030.693249
+Position: Coordinate(x: 1.268015, y: 0.5737027, z: 0.0)
+Timestamp: 1749682030.7410378
+Position: Coordinate(x: 1.268015, y: 0.5737027, z: 0.0)
+Timestamp: 1749682030.7415528
+Position: Coordinate(x: 1.2809304, y: 0.576157, z: 0.0)
+Timestamp: 1749682030.7417989
+Position: Coordinate(x: 1.2871315, y: 0.57733536, z: 0.0)
+Timestamp: 1749682031.047828
+Position: Coordinate(x: 1.2871315, y: 0.57733536, z: 0.0)
+Timestamp: 1749682031.048049
+Position: Coordinate(x: 1.2871315, y: 0.57733536, z: 0.0)
+Timestamp: 1749682031.0482469
+Position: Coordinate(x: 1.2871315, y: 0.57733554, z: 0.0)
+Timestamp: 1749682031.058368
+Position: Coordinate(x: 1.2871315, y: 0.5618931, z: 0.0)
+Timestamp: 1749682031.088352
+Position: Coordinate(x: 1.2871315, y: 0.5618931, z: 0.0)
+Timestamp: 1749682031.088431
+Position: Coordinate(x: 1.2872769, y: 0.5619207, z: 0.0)
+Timestamp: 1749682031.352026
+Position: Coordinate(x: 1.2872769, y: 0.5619207, z: 0.0)
+Timestamp: 1749682031.3522491
+Position: Coordinate(x: 1.2872769, y: 0.5619207, z: 0.0)
+Timestamp: 1749682031.3525019
+Position: Coordinate(x: 1.0644944, y: 0.8150283, z: 0.0)
+Timestamp: 1749682031.363902
+Position: Coordinate(x: 1.0644943, y: 0.7204247, z: 0.0)
+Timestamp: 1749682031.413228
+Position: Coordinate(x: 1.0644943, y: 0.7204247, z: 0.0)
+Timestamp: 1749682031.413441
+Position: Coordinate(x: 1.0644944, y: 0.7204246, z: 0.0)
+Timestamp: 1749682031.66031
+Position: Coordinate(x: 1.0587293, y: 0.7193292, z: 0.0)
+Timestamp: 1749682031.660608
+Position: Coordinate(x: 1.0587293, y: 0.7193292, z: 0.0)
+Timestamp: 1749682031.660815
+Position: Coordinate(x: 0.9986114, y: 0.7876304, z: 0.0)
+Timestamp: 1749682031.664113
+Position: Coordinate(x: 0.9986113, y: 0.7942983, z: 0.0)
+Timestamp: 1749682031.714133
+Position: Coordinate(x: 0.9986113, y: 0.7942983, z: 0.0)
+Timestamp: 1749682031.71434
+Position: Coordinate(x: 0.9472854, y: 0.85261023, z: 0.0)
+Timestamp: 1749682031.975173
+Position: Coordinate(x: 0.95037365, y: 0.85319734, z: 0.0)
+Timestamp: 1749682031.9754329
+Position: Coordinate(x: 0.95037365, y: 0.85319734, z: 0.0)
+Timestamp: 1749682031.975634
+Position: Coordinate(x: 0.95037365, y: 0.85319734, z: 0.0)
+Timestamp: 1749682031.975823
+Position: Coordinate(x: 0.95037353, y: 0.81466645, z: 0.0)
+Timestamp: 1749682032.030155
+Position: Coordinate(x: 0.95037353, y: 0.81466645, z: 0.0)
+Timestamp: 1749682032.030305
+Position: Coordinate(x: 0.946367, y: 0.8139049, z: 0.0)
+Timestamp: 1749682032.280892
+Position: Coordinate(x: 0.946367, y: 0.8139049, z: 0.0)
+Timestamp: 1749682032.28117
+Position: Coordinate(x: 0.946367, y: 0.8139049, z: 0.0)
+Timestamp: 1749682032.281374
+Position: Coordinate(x: 0.946367, y: 0.75342464, z: 0.0)
+Timestamp: 1749682032.330827
+Position: Coordinate(x: 0.946367, y: 0.75342464, z: 0.0)
+Timestamp: 1749682032.331039
+Position: Coordinate(x: 0.94396275, y: 0.7529678, z: 0.0)
+Timestamp: 1749682032.582938
+Position: Coordinate(x: 0.94396275, y: 0.7529678, z: 0.0)
+Timestamp: 1749682032.5831761
+Position: Coordinate(x: 0.94396275, y: 0.7529678, z: 0.0)
+Timestamp: 1749682032.58338
+Position: Coordinate(x: 0.94396263, y: 0.7529678, z: 0.0)
+Timestamp: 1749682032.642074
+Position: Coordinate(x: 0.94396263, y: 0.7160433, z: 0.0)
+Timestamp: 1749682032.64234
+Position: Coordinate(x: 0.9313494, y: 0.7136464, z: 0.0)
+Timestamp: 1749682032.8838491
+Position: Coordinate(x: 0.9313494, y: 0.7136464, z: 0.0)
+Timestamp: 1749682032.884131
+Position: Coordinate(x: 0.9313494, y: 0.7136464, z: 0.0)
+Timestamp: 1749682032.8843331
+Position: Coordinate(x: 0.9313494, y: 0.6638492, z: 0.0)
+Timestamp: 1749682032.957263
+Position: Coordinate(x: 0.9313494, y: 0.6638492, z: 0.0)
+Timestamp: 1749682032.9574761
+Position: Coordinate(x: 0.9324318, y: 0.66405493, z: 0.0)
+Timestamp: 1749682033.190655
+Position: Coordinate(x: 0.9324318, y: 0.66405493, z: 0.0)
+Timestamp: 1749682033.190878
+Position: Coordinate(x: 0.9324318, y: 0.66405493, z: 0.0)
+Timestamp: 1749682033.191077
+Position: Coordinate(x: 0.9324317, y: 0.66405493, z: 0.0)
+Timestamp: 1749682033.394958
+Position: Coordinate(x: 0.9324318, y: 0.66405493, z: 0.0)
+Timestamp: 1749682033.395175
+Position: Coordinate(x: 0.9324318, y: 0.66405505, z: 0.0)
+Timestamp: 1749682033.395378
+Discovered: 92ad9ad790317e492aa33b2c9fbbab09
+true
+Position: Coordinate(x: 0.944279, y: 0.66630614, z: 0.0)
+Timestamp: 1749682033.501771
+Position: Coordinate(x: 0.944279, y: 0.66630614, z: 0.0)
+Timestamp: 1749682033.501997
+Position: Coordinate(x: 0.944279, y: 0.66630614, z: 0.0)
+Timestamp: 1749682033.502194
+Position: Coordinate(x: 0.944279, y: 0.66630614, z: 0.0)
+Timestamp: 1749682033.502376
+Position: Coordinate(x: 0.944279, y: 0.66630614, z: 0.0)
+Timestamp: 1749682033.809454
+Position: Coordinate(x: 0.9472571, y: 0.6668721, z: 0.0)
+Timestamp: 1749682033.809725
+Position: Coordinate(x: 0.9472571, y: 0.6668721, z: 0.0)
+Timestamp: 1749682033.8099298
+Position: Coordinate(x: 0.9472571, y: 0.6668721, z: 0.0)
+Timestamp: 1749682033.81011
+Position: Coordinate(x: 0.95036477, y: 0.6674626, z: 0.0)
+Timestamp: 1749682034.115035
+Position: Coordinate(x: 0.95036477, y: 0.6674626, z: 0.0)
+Timestamp: 1749682034.115119
+Position: Coordinate(x: 0.95036477, y: 0.6674626, z: 0.0)
+Timestamp: 1749682034.115195
+Position: Coordinate(x: 0.95036477, y: 0.6674626, z: 0.0)
+Timestamp: 1749682034.115264
+Position: Coordinate(x: 0.9469156, y: 0.66680723, z: 0.0)
+Timestamp: 1749682034.424185
+Position: Coordinate(x: 0.9469156, y: 0.66680723, z: 0.0)
+Timestamp: 1749682034.424397
+Position: Coordinate(x: 0.9469156, y: 0.66680723, z: 0.0)
+Timestamp: 1749682034.4245849
+Position: Coordinate(x: 0.9469156, y: 0.66680723, z: 0.0)
+Timestamp: 1749682034.424768
+Position: Coordinate(x: 0.94265276, y: 0.6659971, z: 0.0)
+Timestamp: 1749682034.7411308
+Position: Coordinate(x: 0.94265276, y: 0.6659971, z: 0.0)
+Timestamp: 1749682034.7413568
+Position: Coordinate(x: 0.94265276, y: 0.6659971, z: 0.0)
+Timestamp: 1749682034.741575
+Position: Coordinate(x: 0.94265276, y: 0.6659971, z: 0.0)
+Timestamp: 1749682034.741817
+Position: Coordinate(x: 0.96033496, y: 0.6693572, z: 1.8325946)
+Timestamp: 1749682035.0525022
+Position: Coordinate(x: 0.96033496, y: 0.6693572, z: 1.8325946)
+Timestamp: 1749682035.0526628
+Position: Coordinate(x: 0.96033496, y: 0.6693572, z: 1.8325946)
+Timestamp: 1749682035.0528111
+Position: Coordinate(x: 0.96033496, y: 0.6693572, z: 1.8325946)
+Timestamp: 1749682035.0529451
+Connected to: <EstimoteUWB.PeripheralAdapter: 0x126295420>
+Position: Coordinate(x: 0.9876138, y: 0.674541, z: 2.2292688)
+Timestamp: 1749682035.35758
+Position: Coordinate(x: 0.9876138, y: 0.674541, z: 2.2292688)
+Timestamp: 1749682035.357805
+Position: Coordinate(x: 0.9876138, y: 0.674541, z: 2.2292688)
+Timestamp: 1749682035.358
+Position: Coordinate(x: 0.9876138, y: 0.674541, z: 2.2292688)
+Timestamp: 1749682035.358177
+Position: Coordinate(x: 0.9876138, y: 0.674541, z: 2.2292688)
+Timestamp: 1749682035.662449
+Position: Coordinate(x: 0.99948984, y: 0.6767977, z: 2.3497264)
+Timestamp: 1749682035.662724
+Position: Coordinate(x: 0.99948984, y: 0.6767977, z: 2.3497264)
+Timestamp: 1749682035.662926
+Position: Coordinate(x: 0.99948984, y: 0.6767977, z: 2.3497264)
+Timestamp: 1749682035.663107
